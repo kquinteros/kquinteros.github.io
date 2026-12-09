@@ -12,8 +12,13 @@
   {
     "listing": "/projects.html",
     "items": [
+      "/projects/florida-fig-wasps/index.html",
+      "/projects/florida-ficus/index.html",
       "/projects/fig-wasp-genomics/index.html",
-      "/projects/chemical_ecology/index.html"
+      "/projects/chemosensory-evolution/index.html",
+      "/projects/phylogeography/index.html",
+      "/projects/chemical_ecology/index.html",
+      "/projects/fig-wasp-communities/index.html"
     ]
   }
 ]
