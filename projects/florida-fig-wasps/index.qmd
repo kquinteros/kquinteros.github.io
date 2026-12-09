@@ -10,7 +10,7 @@ image: idarnes-close-up.jpg
 **Study system:** *Ficus aurea*, *F. citrifolia* (and naturalized *F. benghalensis*), their pollinators (*Pegoscapus*, *Eupristina*), and non-pollinating fig wasps (NPFWs)\
 **Region:** Southern Florida, sampled over three years (2024–2026)\
 **Approach:** Field sampling of figs and emerging wasps, community analyses, COI barcoding and phylogenetics, and whole-genome resequencing of the fig hosts\
-**Stage:** Manuscript in preparation (*Evidence of cryptic fig wasp diversity and introgression in Florida's native fig–fig wasp mutualisms*) [TODO: confirm status and that you are happy to share these results before publication]{.placeholder}\
+**Stage:** Manuscript in preparation (*Evidence of cryptic fig wasp diversity and introgression in Florida's native fig–fig wasp mutualisms*) [TODO: update status when submitted]{.placeholder}\
 **Collaborators:** Wasp identifications with fig wasp taxonomist Fernando Henrique Farache (Instituto Federal Goiano, Brazil) [TODO: add other co-authors and lab]{.placeholder}
 :::
 
