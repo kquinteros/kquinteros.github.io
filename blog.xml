@@ -40,7 +40,7 @@
 </section>
 </section>
 <section id="cell-preparation-and-restriction-enzyme-digestion" class="level2">
-<h2 class="anchored" data-anchor-id="cell-preparation-and-restriction-enzyme-digestion"><strong>1. Cell Preparation and Restriction Enzyme Digestion</strong></h2>
+<h2 class="anchored" data-anchor-id="cell-preparation-and-restriction-enzyme-digestion">1. Cell Preparation and Restriction Enzyme Digestion</h2>
 <p>Prepare prior:</p>
 <p>double cross-linking buffer: <strong>1.5 mM EGS</strong> and <strong>1% formaldehyde</strong></p>
 <ol type="1">
@@ -84,7 +84,7 @@
 <hr>
 </section>
 <section id="mmei-half-linker-ligation" class="level2">
-<h2 class="anchored" data-anchor-id="mmei-half-linker-ligation"><strong>2. MmeI Half-Linker Ligation</strong></h2>
+<h2 class="anchored" data-anchor-id="mmei-half-linker-ligation">2. MmeI Half-Linker Ligation</h2>
 <ol type="1">
 <li>For each tube (500 ul) of digested chromatin (Tube A and Tube B), add:</li>
 </ol>
@@ -102,7 +102,7 @@
 <hr>
 </section>
 <section id="purification-of-linker-ligated-chromatin-dnaprotein-complex" class="level2">
-<h2 class="anchored" data-anchor-id="purification-of-linker-ligated-chromatin-dnaprotein-complex"><strong>3. Purification of Linker-Ligated Chromatin DNA–Protein Complex</strong></h2>
+<h2 class="anchored" data-anchor-id="purification-of-linker-ligated-chromatin-dnaprotein-complex">3. Purification of Linker-Ligated Chromatin DNA–Protein Complex</h2>
 <ol type="1">
 <li>Centrifuge at <strong>17,000 rpm for 1 h at 4 °C</strong>.<br>
 </li>
@@ -115,7 +115,7 @@
 <hr>
 </section>
 <section id="in-gel-ligation" class="level2">
-<h2 class="anchored" data-anchor-id="in-gel-ligation"><strong>4. In-Gel Ligation</strong></h2>
+<h2 class="anchored" data-anchor-id="in-gel-ligation">4. In-Gel Ligation</h2>
 <ol type="1">
 <li>Dissolve pellets from Tubes A and B in <strong>50 μL of 1% SDS</strong>, then combine into one tube.<br>
 </li>
@@ -135,7 +135,7 @@
 <hr>
 </section>
 <section id="reversal-of-cross-linking-and-dna-purification" class="level2">
-<h2 class="anchored" data-anchor-id="reversal-of-cross-linking-and-dna-purification"><strong>5. Reversal of Cross-Linking and DNA Purification</strong></h2>
+<h2 class="anchored" data-anchor-id="reversal-of-cross-linking-and-dna-purification">5. Reversal of Cross-Linking and DNA Purification</h2>
 <ol type="1">
 <li>Melt agarose gel and digest with <strong>20 μL β-agarase at 65 °C for 1 h</strong>.<br>
 </li>
@@ -172,7 +172,7 @@
 <hr>
 </section>
 <section id="mmei-digestion-and-purification-of-80-bp-dlo-hi-c-dna-fragments" class="level2">
-<h2 class="anchored" data-anchor-id="mmei-digestion-and-purification-of-80-bp-dlo-hi-c-dna-fragments"><strong>6. MmeI Digestion and Purification of 80-bp DLO Hi-C DNA Fragments</strong></h2>
+<h2 class="anchored" data-anchor-id="mmei-digestion-and-purification-of-80-bp-dlo-hi-c-dna-fragments">6. MmeI Digestion and Purification of 80-bp DLO Hi-C DNA Fragments</h2>
 <ol type="1">
 <li>To <strong>160 μL DNA</strong>, add:
 <ul>
@@ -214,9 +214,9 @@
 <hr>
 </section>
 <section id="illumina-sequencing-library-construction" class="level2">
-<h2 class="anchored" data-anchor-id="illumina-sequencing-library-construction"><strong>7. Illumina sequencing library construction</strong></h2>
+<h2 class="anchored" data-anchor-id="illumina-sequencing-library-construction">7. Illumina sequencing library construction</h2>
 <section id="adapter-ligation" class="level3">
-<h3 class="anchored" data-anchor-id="adapter-ligation"><strong>Adapter Ligation</strong></h3>
+<h3 class="anchored" data-anchor-id="adapter-ligation">Adapter Ligation</h3>
 <p>Reagents and volumes (per reaction): | <strong>Reagent</strong> | <strong>Concentration</strong> | <strong>Volume (µL)</strong> | |—————————-|———————-|—————–| | DLO Hi-C DNA fragments | — | 40 | | PE-adapter 1 | 500 ng/µL | 1.5 | | PE-adapter 2 | 500 ng/µL | 1.5 | | 10× T4 DNA Ligase Buffer | 10× | 5 | | T4 DNA Ligase (Thermo) | 2 U/µL | 2 | | <strong>Total Volume</strong> | — | <strong>50</strong> |</p>
 <ol type="1">
 <li>Combine the reagents listed above in a sterile microcentrifuge tube.</li>
@@ -225,7 +225,7 @@
 </ol>
 </section>
 <section id="adapter-cleanup" class="level3">
-<h3 class="anchored" data-anchor-id="adapter-cleanup"><strong>Adapter Cleanup</strong></h3>
+<h3 class="anchored" data-anchor-id="adapter-cleanup">Adapter Cleanup</h3>
 <ol type="1">
 <li>Add 90 µL (1.8x) AMPure XP beads to the ligation reaction.</li>
 <li>Mix thoroughly and incubate at room temperature for 5 min.</li>
@@ -236,14 +236,14 @@
 </ol>
 </section>
 <section id="dna-repair" class="level3">
-<h3 class="anchored" data-anchor-id="dna-repair"><strong>DNA Repair</strong></h3>
+<h3 class="anchored" data-anchor-id="dna-repair">DNA Repair</h3>
 <ol type="1">
 <li>Combine eluted DNA with PreCR Repair Mix for a total volume of 50 µL.</li>
 <li>Incubate at 37 °C for 20 min.</li>
 </ol>
 </section>
 <section id="pcr-amplification" class="level3">
-<h3 class="anchored" data-anchor-id="pcr-amplification"><strong>PCR Amplification</strong></h3>
+<h3 class="anchored" data-anchor-id="pcr-amplification">PCR Amplification</h3>
 <ol type="1">
 <li>Set up PCR using 5–10 µL repaired DNA as the template and PCR Master Mix per manufacturer’s protocol.</li>
 <li>Amplify for fewer than 13 cycles.</li>
@@ -254,10 +254,10 @@
 <hr>
 </section>
 </section>
-<section id="reagents-and-materials" class="level1">
-<h1>Reagents and Materials</h1>
+<section id="reagents-and-materials" class="level2">
+<h2 class="anchored" data-anchor-id="reagents-and-materials">Reagents and Materials</h2>
 <section id="cross-linking" class="level3">
-<h3 class="anchored" data-anchor-id="cross-linking"><strong>Cross-Linking</strong></h3>
+<h3 class="anchored" data-anchor-id="cross-linking">Cross-Linking</h3>
 <ul class="task-list">
 <li><label><input type="checkbox">PBS (ice-cold)<br>
 </label></li>
@@ -270,7 +270,7 @@
 <hr>
 </section>
 <section id="lysis-and-digestion" class="level3">
-<h3 class="anchored" data-anchor-id="lysis-and-digestion"><strong>Lysis and Digestion</strong></h3>
+<h3 class="anchored" data-anchor-id="lysis-and-digestion">Lysis and Digestion</h3>
 <ul class="task-list">
 <li><label><input type="checkbox" checked="">Tris-HCl (10 mM, pH 8.0)<br>
 </label></li>
@@ -291,7 +291,7 @@
 <hr>
 </section>
 <section id="linker-ligation" class="level3">
-<h3 class="anchored" data-anchor-id="linker-ligation"><strong>Linker Ligation</strong></h3>
+<h3 class="anchored" data-anchor-id="linker-ligation">Linker Ligation</h3>
 <ul class="task-list">
 <li><label><input type="checkbox">Annealed Half-linker A and B oligos (600 ng/μL) <strong>(see notes for annealing protocol)</strong></label></li>
 <li><label><input type="checkbox">ATP (100 mM)<br>
@@ -302,7 +302,7 @@
 </ul>
 </section>
 <section id="half-linker-set-1-hindiii" class="level3">
-<h3 class="anchored" data-anchor-id="half-linker-set-1-hindiii"><strong>Half-Linker Set 1 (HindIII)</strong></h3>
+<h3 class="anchored" data-anchor-id="half-linker-set-1-hindiii">Half-Linker Set 1 (HindIII)</h3>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -335,7 +335,7 @@
 </table>
 </section>
 <section id="half-linker-set-2-hindiii" class="level3">
-<h3 class="anchored" data-anchor-id="half-linker-set-2-hindiii"><strong>Half-Linker Set 2 (HindIII)</strong></h3>
+<h3 class="anchored" data-anchor-id="half-linker-set-2-hindiii">Half-Linker Set 2 (HindIII)</h3>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -369,7 +369,7 @@
 <hr>
 </section>
 <section id="in-gel-ligation-1" class="level3">
-<h3 class="anchored" data-anchor-id="in-gel-ligation-1"><strong>In-Gel Ligation</strong></h3>
+<h3 class="anchored" data-anchor-id="in-gel-ligation-1">In-Gel Ligation</h3>
 <ul class="task-list">
 <li><label><input type="checkbox">T4 DNA ligation buffer (1×; Thermo)<br>
 </label></li>
@@ -380,7 +380,7 @@
 <hr>
 </section>
 <section id="cross-link-reversal-and-dna-purification" class="level3">
-<h3 class="anchored" data-anchor-id="cross-link-reversal-and-dna-purification"><strong>Cross-Link Reversal and DNA Purification</strong></h3>
+<h3 class="anchored" data-anchor-id="cross-link-reversal-and-dna-purification">Cross-Link Reversal and DNA Purification</h3>
 <ul class="task-list">
 <li><label><input type="checkbox">β-Agarase (Takara)<br>
 </label></li>
@@ -405,7 +405,7 @@
 <hr>
 </section>
 <section id="mmei-digestion-and-dna-recovery" class="level3">
-<h3 class="anchored" data-anchor-id="mmei-digestion-and-dna-recovery"><strong>MmeI Digestion and DNA Recovery</strong></h3>
+<h3 class="anchored" data-anchor-id="mmei-digestion-and-dna-recovery">MmeI Digestion and DNA Recovery</h3>
 <ul class="task-list">
 <li><label><input type="checkbox">CutSmart buffer (10×; NEB)<br>
 </label></li>
@@ -420,9 +420,9 @@
 <hr>
 </section>
 <section id="illumina-library-construction" class="level3">
-<h3 class="anchored" data-anchor-id="illumina-library-construction"><strong>Illumina Library Construction</strong></h3>
+<h3 class="anchored" data-anchor-id="illumina-library-construction">Illumina Library Construction</h3>
 <section id="adapter-ligation-1" class="level4">
-<h4 class="anchored" data-anchor-id="adapter-ligation-1"><strong>Adapter ligation</strong></h4>
+<h4 class="anchored" data-anchor-id="adapter-ligation-1">Adapter ligation</h4>
 <ul class="task-list">
 <li><label><input type="checkbox">10× T4 DNA Ligase Buffer</label></li>
 <li><label><input type="checkbox">T4 DNA Ligase (Thermo; 2 U/µL)</label></li>
@@ -434,7 +434,7 @@
 </section>
 </section>
 <section id="adapter-cleanup-1" class="level3">
-<h3 class="anchored" data-anchor-id="adapter-cleanup-1"><strong>Adapter Cleanup</strong></h3>
+<h3 class="anchored" data-anchor-id="adapter-cleanup-1">Adapter Cleanup</h3>
 <ul class="task-list">
 <li><label><input type="checkbox">AMPure XP beads</label></li>
 <li><label><input type="checkbox">80% ethanol</label></li>
@@ -442,13 +442,13 @@
 </ul>
 </section>
 <section id="dna-repair-1" class="level3">
-<h3 class="anchored" data-anchor-id="dna-repair-1"><strong>DNA Repair</strong></h3>
+<h3 class="anchored" data-anchor-id="dna-repair-1">DNA Repair</h3>
 <ul class="task-list">
 <li><label><input type="checkbox">PreCR Repair Mix (NEB): per manufacturer’s instructions</label></li>
 </ul>
 </section>
 <section id="pcr-amplification-1" class="level3">
-<h3 class="anchored" data-anchor-id="pcr-amplification-1"><strong>PCR Amplification</strong></h3>
+<h3 class="anchored" data-anchor-id="pcr-amplification-1">PCR Amplification</h3>
 <ul class="task-list">
 <li><label><input type="checkbox">Repaired DNA: 5–10 µL (template)</label></li>
 <li><label><input type="checkbox">PCR master mix: per manufacturer’s protocol</label></li>
@@ -474,6 +474,7 @@
 </table>
 <hr>
 </section>
+</section>
 <section id="notes" class="level2">
 <h2 class="anchored" data-anchor-id="notes">Notes</h2>
 <p><strong>Generation of MmeI Half-Linkers</strong> To phosphorylate and anneal paired oligonucleotides to generate MmeI half-linkers. This have to be done separately for each half linker.</p>
@@ -491,7 +492,6 @@
 <p><em>post image credit: © majcot - stock.adobe.com</em></p>
 
 
-</section>
 </section>
 
  ]]></description>
@@ -1641,6 +1641,7 @@ font-style: inherit;">theme_minimal</span>()</span></code></pre></div></div>
   <category>DNA</category>
   <category>Ficus</category>
   <category>NGS</category>
+  <category>R</category>
   <guid>https://kquinteros.github.io/posts/2025-11-03-best-lib/2025-11-03.html</guid>
   <pubDate>Mon, 03 Nov 2025 05:00:00 GMT</pubDate>
   <media:content url="https://kquinteros.github.io/images/DNA-color-AdobeStock_533862779.png" medium="image" type="image/png" height="144" width="144"/>
@@ -1735,7 +1736,7 @@ font-style: inherit;">theme_minimal</span>()</span></code></pre></div></div>
 
 
 <section id="i-switched-my-website-to-quarto" class="level2">
-<h2 class="anchored" data-anchor-id="i-switched-my-website-to-quarto"><strong>I Switched My Website to Quarto</strong></h2>
+<h2 class="anchored" data-anchor-id="i-switched-my-website-to-quarto">I Switched My Website to Quarto</h2>
 <p>After a long time using a Jekyll + Bootstrap setup, I finally migrated my website to <strong>Quarto</strong>! Updating my old site had become pretty cumbersome. Every small change required tweaking templates and rebuilding pages manually.</p>
 <p>Since I’ve already been using <strong>Quarto</strong> for my notes, project documentation, and even writing manuscripts, switching my website to the same framework was pretty easy.&nbsp;</p>
 <p>post image credit: © <a href="https://stock.adobe.com/contributor/210391861/arkinasi?load_type=author&amp;prev_url=detail">arkinasi</a> - stock.adobe.com</p>
