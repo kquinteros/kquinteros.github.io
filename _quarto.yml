@@ -4,6 +4,7 @@ project:
    - resources/Kevin-Quinteros-Resume.pdf
 website:
   title: "Kevin Quinteros"
+  site-url: "https://kquinteros.github.io"
   navbar:
     right:
       - href: index.qmd
