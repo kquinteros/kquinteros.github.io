@@ -1,0 +1,51 @@
+---
+title: "Chemical Ecology of Figs"
+description: "Figs attract their host-specific pollinators with scent. Using genomic data to identify hybrid figs and comparing their floral volatiles with those of the parent species, this project found that hybrids share many compounds with their parents but also produce novel ones."
+date: "2022-08-02"
+categories: [Chemical Ecology, Hybridization, Floral Volatiles, Ficus]
+image: fig-volatiles.jpeg
+---
+
+::: project-facts
+**Study system:** *Ficus maxima*, *Ficus glabrata*, and their hybrids (*Ficus* section *Pharmacosycea*)\
+**Approach:** Genomic identification of hybrids combined with analysis of floral volatile organic compounds (VOCs)\
+**Stage:** A chapter of my PhD dissertation; manuscript in preparation [TODO: confirm status]{.placeholder}\
+**Collaborators:** [TODO: list collaborators and lab affiliations]{.placeholder}\
+**Field site:** [TODO: add location of field sampling]{.placeholder}
+:::
+
+## Research question
+
+Receptive figs (*Ficus*) attract their highly host-specific pollinator wasps (family Agaonidae) using volatile organic chemicals. These chemicals vary in type and concentration among fig species and are thought to drive pollinator specificity. However, host switching and pollinator sharing among figs and wasps are increasingly recognized, and they create opportunities for hybridization between fig species. This project asks: **what do hybrid figs smell like?** If hybrids produce scents that differ from both parents, floral chemistry could affect which pollinators visit them, with consequences for gene flow and speciation in the mutualism.
+
+## Approach
+
+We used genomic data to identify hybrid figs and their parent species, and then collected and compared the volatile chemicals released by receptive figs of each group.
+
+![Field headspace sampling of volatiles from receptive figs.](field-volatile-sampling.jpg){fig-align="center" width="70%"}
+
+## Data and methods
+
+-   **Hybrid identification.** Genome-wide genetic data from *F. maxima*, *F. glabrata*, and putative hybrids, analyzed with genetic clustering (ancestry proportions), hybrid-class assignment (pure parents, F1 hybrids, and backcrosses), and principal component analysis. [TODO: confirm the sequencing method and the hybrid-classification software]{.placeholder}
+-   **Volatile collection.** Headspace sampling of volatiles from receptive figs in the field, both on the tree and from detached receptive figs. [TODO: confirm sampling method, adsorbent, and sample sizes]{.placeholder}
+-   **Chemical analysis.** [TODO: confirm analytical method, e.g., GC-MS, and compound identification approach]{.placeholder}
+-   **Comparisons.** Overlap of compounds among parents and hybrids, and ordination of volatile profiles (principal component analysis and constrained ordination).
+
+![Left: field sampling of fig volatiles and a receptive fig. Centre: genetic identification of *F. maxima*, *F. glabrata*, F1 hybrids, and backcrosses. Right: compounds shared among parents and hybrids, and ordination of volatile profiles from detached receptive figs.](fig-volatiles.jpeg){fig-align="center" width="100%"}
+
+## Key findings
+
+-   Genetic data identified hybrids between *F. maxima* and *F. glabrata*, including F1 hybrids and backcrosses.
+-   Hybrids shared many volatile compounds with their parent species.
+-   Hybrids also produced unique compounds not found in either parent, an example of transgressive trait expression.
+-   Volatile profiles separated the two parent species and the hybrids in ordination space.
+-   [TODO: add key numbers, e.g., total compounds detected and the number unique to hybrids]{.placeholder}
+
+## Why it matters
+
+The presence of novel compounds in hybrids suggests that the flexibility of certain biosynthetic enzymes may allow hybrids to produce new chemical scents. Because scent is a key signal for pollinator attraction, hybrid scent could change which wasps visit a fig, either reinforcing barriers between fig species or opening new routes for pollinator sharing. Future research integrating genetics and chemical composition may explain fig and wasp specificity and the evolution of speciation in this pollination mutualism.
+
+## Outputs
+
+-   Quinteros K (2022). *An integrated approach to studying the coevolution of the fig and fig-wasp mutualism.* PhD dissertation, Iowa State University. <https://doi.org/10.31274/td-20240329-59>
+-   [TODO: add manuscript or preprint citation and links to data or code]{.placeholder}

@@ -1,15 +1,27 @@
 ---
 title: "Projects"
+description: "Research on the ecology, evolution, and genomics of the fig and fig wasp mutualism."
 listing:
   contents: projects
   sort: "date desc"
   type: default
+  fields: [image, title, description, categories]
+  categories: true
+  image-height: 160px
   feed:
     categories: ["R"]
 page-layout: full
+include-in-header:
+  text: |
+    <style>
+    /* project listing shows no date/author column, so drop the empty space it reserves */
+    #listing-listing .quarto-post .metadata { display: none; }
+    </style>
 title-block-banner: false
 
 comments:
   utterances:
     repo: kquinteros/phylofignatico-comments 
 ---
+
+My research uses figs (*Ficus*) and their pollinating fig wasps (Agaonidae) to ask how a tightly coevolved mutualism generates and maintains diversity. The projects below span population genetics, community-level co-diversification, chemical ecology, and genome evolution. Click any project for a full description of the question, approach, findings, and related outputs.

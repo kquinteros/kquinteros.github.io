@@ -1,4 +1,4 @@
-# options specified here will apply to all posts in this folder
+# options specified here will apply to all project pages in this folder
 
 # freeze computational output
 # (see https://quarto.org/docs/projects/code-execution.html#freeze)
@@ -11,3 +11,14 @@ title-block-banner: true
 comments:
   utterances:
     repo: kquinteros/phylofignatico-comments
+
+# my author info ----
+author:
+  - name: Kevin Quinteros
+    orcid: 0000-0002-7121-129X
+
+# shared project-page formatting (a page can override)
+format:
+  html:
+    toc: true
+    toc-depth: 2

@@ -1,0 +1,56 @@
+---
+title: "Genomic Adaptation in Fig Wasps"
+description: "The genome of *Pegoscapus hoffmeyeri* sp. A, the pollinator of *Ficus obtusifolia*, reveals unusually large transposable element (TE)-rich regions around the centromeres. Low recombination in these regions shapes how genes evolve across the genome."
+date: "2025-08-15"
+categories: [Genome Assembly, Molecular Evolution, Transposable Elements, Pegoscapus]
+image: Pegoscapus.png
+---
+
+::: project-facts
+**Study system:** *Pegoscapus hoffmeyeri* sp. A, obligate pollinator of *Ficus obtusifolia*\
+**Approach:** Genome assembly and annotation, transposable element (TE) analysis, and molecular evolution\
+**Stage:** Published in *Genome Biology and Evolution* ([Zhao, Quinteros & Machado 2025](https://doi.org/10.1093/gbe/evaf158)); ongoing population genomics [TODO: confirm]{.placeholder}\
+**Lab:** Machado Lab, Department of Biology, University of Maryland [TODO: confirm wording]{.placeholder}
+:::
+
+## Research question
+
+Transposable elements (TEs) make up a large part of most eukaryotic genomes, even though they are generally considered harmful. They tend to accumulate in gene-poor regions such as telomeres and pericentromeres, where low recombination limits their harmful effects. What happens when these TE-rich, low-recombination regions are unusually large and contain many genes? This project uses the genome of a Neotropical fig wasp to ask how genome organization shapes the way genes evolve.
+
+## Approach
+
+We assembled and annotated the genome of *Pegoscapus hoffmeyeri* sp. A (511.79 Mbp), mapped the distribution of TEs along each chromosome, and compared nucleotide diversity, protein-coding gene evolution, and gene features between TE-rich regions and the rest of the genome.
+
+## Data and methods
+
+-   Genome assembly and annotation of *P. hoffmeyeri* sp. A. [TODO: confirm sequencing technologies (e.g., PacBio HiFi, Illumina, Hi-C) and assembly and annotation tools]{.placeholder}
+-   TE annotation and identification of pericentromeric TE-rich regions.
+-   Gene completeness assessment with BUSCO (Benchmarking Universal Single-Copy Orthologs).
+-   Nucleotide diversity and protein-coding sequence evolution compared between TE-rich regions and the rest of the genome.
+-   Gene composition analyses, including GC content at third codon positions (GC3).
+
+## Key findings
+
+-   All chromosomes carry unusually large and continuous pericentromeric TE-rich regions.
+-   These regions span nearly half (46%) of the genome and contain over 40% of all annotated genes, including 30% of conserved BUSCO genes.
+-   Low recombination in TE-rich regions produces strongly bimodal patterns of molecular evolution across the genome.
+-   Nucleotide diversity and protein-coding gene evolution in TE-rich regions are consistent with reduced efficiency of selection, suggestive of strong Hill–Robertson effects.
+-   Reduced GC3 is the most distinctive feature of genes in TE-rich regions, a pattern that likely results from the absence of GC-biased gene conversion.
+
+## Why it matters
+
+The *P. hoffmeyeri* genome is a striking example of how a compartmentalized genome, with TEs concentrated in large low-recombination regions, can lead to context-dependent gene evolution shaped by common evolutionary forces. Because many genes sit in regions where selection is less efficient, genome organization needs to be considered when testing for adaptation in fig wasps, for example in genes linked to host recognition.
+
+## Ongoing directions
+
+[TODO: confirm or edit. The earlier version of this page listed the following planned work:]{.placeholder}
+
+-   Population genomics of *Pegoscapus* fig wasps (π, d~XY~, F~ST~) to study divergence, adaptation, and speciation.
+-   Selection scans across chemosensory gene families, which may underlie host-fig recognition.
+-   Whole-genome sequencing with PacBio HiFi and Illumina.
+
+## Outputs
+
+-   Zhao Z, Quinteros K, Machado CA (2025). Evolutionary consequences of unusually large pericentric TE-rich regions in the genome of a Neotropical fig wasp. *Genome Biology and Evolution* 17(9): evaf158. <https://doi.org/10.1093/gbe/evaf158>
+-   Related lab methods: [High-molecular-weight DNA extraction from *Ficus* leaves and fig wasps](../../posts/2025-10-29-hmw-DNA/2025-10-29-p2.qmd) and [DLO Hi-C protocol](../../posts/2025-11-04-DLo-HiC/2025-11-04.qmd)
+-   [TODO: add data accessions (e.g., NCBI BioProject) and links to code]{.placeholder}
