@@ -1,0 +1,54 @@
+---
+title: "Cryptic Fig Wasp Diversity in Florida"
+description: "Florida's two native figs, *Ficus aurea* and *F. citrifolia*, host pollinating and non-pollinating fig wasps that were described decades ago from morphology alone. Combining field sampling, COI barcoding, and fig population genomics, this project finds cryptic wasp lineages, pollinator sharing between the two figs, and genomic evidence of introgression."
+date: "2026-11-23"
+categories: [Community Ecology, DNA Barcoding, Population Genomics, Ficus, Pegoscapus]
+image: idarnes-close-up.jpg
+---
+
+::: project-facts
+**Study system:** *Ficus aurea*, *F. citrifolia* (and naturalized *F. benghalensis*), their pollinators (*Pegoscapus*, *Eupristina*), and non-pollinating fig wasps (NPFWs)\
+**Region:** Southern Florida, sampled over three years (2024–2026)\
+**Approach:** Field sampling of figs and emerging wasps, community analyses, COI barcoding and phylogenetics, and whole-genome resequencing of the fig hosts\
+**Stage:** Manuscript in preparation (*Evidence of cryptic fig wasp diversity and introgression in Florida's native fig–fig wasp mutualisms*) [TODO: confirm status and that you are happy to share these results before publication]{.placeholder}\
+**Collaborators:** Wasp identifications with fig wasp taxonomist Fernando Henrique Farache (Instituto Federal Goiano, Brazil) [TODO: add other co-authors and lab]{.placeholder}
+:::
+
+## Research question
+
+In tightly coupled interactions such as mutualisms, cryptic species can hide the true pattern of partner associations and make species interactions and community structure hard to interpret. Florida hosts the only two fig species native to the continental United States, *Ficus aurea* and *F. citrifolia*. Their pollinating and non-pollinating fig wasp communities were described ecologically three to four decades ago, but species boundaries still rest almost entirely on morphology. This project asks: **how many wasp species are really there, how strictly are they tied to each host, and do the two native figs exchange genes?**
+
+## Approach
+
+We collected and geo-referenced fig trees across southern Florida, reared wasps from their figs (syconia), and sorted them to morphospecies. We then tested whether morphospecies contain cryptic lineages with mitochondrial COI barcoding, analysed how non-pollinating wasps co-occur within figs, and used whole-genome resequencing of the fig hosts to look for introgression.
+
+![A non-pollinating fig wasp (*Idarnes*) inside a fig.](idarnes-close-up.jpg){fig-align="center" width="70%"}
+
+## Data and methods
+
+-   **Field sampling.** 299 *F. aurea*, 27 *F. citrifolia*, and 16 *F. benghalensis* trees sampled across three years. Wasps were reared from syconia and identified to morphospecies; syconia were scored as pollinated or unpollinated, and foundress number was recorded.
+-   **Community analyses.** NPFW frequency, abundance, and richness per syconium (Conway–Maxwell–Poisson GLMM with tree as a random effect); effects of pollination status on NPFW occurrence and abundance; pairwise co-occurrence with a probabilistic co-occurrence model and Spearman correlations, with Benjamini–Hochberg correction.
+-   **COI barcoding.** Sanger sequencing of COI for 98 pollinators and 155 NPFWs; alignment with MAFFT and trimAl; maximum-likelihood phylogenies in IQ-TREE 3 with ModelFinder and ultrafast bootstrap.
+-   **Host population genomics.** Whole-genome resequencing (Element AVITI, 2 × 150 bp) of eight *F. aurea* and four *F. citrifolia*; reads mapped with Parabricks (BWA-MEM), variants called with DeepVariant and jointly genotyped with GLnexus in a Snakemake workflow; population structure from PCA (SNPRelate) and sNMF ancestry estimates (LEA).
+
+## Key findings
+
+-   **Cryptic lineages.** COI revealed cryptic mitochondrial lineages within the pollinators *Pegoscapus mexicanus* (from *F. aurea*) and *P. franki* (from *F. citrifolia*), and within the NPFW genera *Idarnes* (*carme* group), *Heterandrium*, and *Physothorax*.
+-   **A host switch.** *F. aurea* is pollinated by two *Pegoscapus* lineages that are not sister taxa, which points to at least one host switch rather than divergence in place.
+-   **Pollinator sharing.** A few *P. franki* individuals developed in *F. aurea* figs, consistent with occasional heterospecific pollination.
+-   **Non-random wasp communities.** From morphology-based identifications of over 500 syconia, five pairs of NPFW species in *F. aurea* co-occurred non-randomly; four pairs co-occurred less often than expected, consistent with competition or trophic interactions.
+-   **Pollination dependence differs between hosts.** NPFWs developed in unpollinated *F. aurea* figs, but never in unpollinated *F. citrifolia* figs.
+-   **Introgression between figs.** Whole-genome data separated the two fig species and identified one *F. aurea* individual with about 16% *F. citrifolia* ancestry, in the direction predicted by pollinator sharing.
+
+![Mean abundance (± SD) of non-pollinating fig wasp morphospecies per syconium in *F. aurea* and *F. citrifolia*. Names are based on morphology; COI phylogenies resolve some of these as multiple lineages.](fig-npfw-abundance.png){fig-align="center" width="100%"}
+
+## Why it matters
+
+Even this small, two-host fig–wasp system holds more cryptic diversity and more permeable host boundaries than morphology alone suggests. Accurate counts of partner species are essential for understanding competition among wasps, how strictly partners are matched, and how pollinator sharing can lead to gene flow between fig species. The results point to the need for genome-wide data and denser sampling to resolve coevolution in the fig–fig wasp mutualism, which is the aim of my [population genomics of Florida's native figs](../florida-ficus/index.qmd).
+
+## Outputs
+
+-   Quinteros K, *et al.* Evidence of cryptic fig wasp diversity and introgression in Florida's native fig–fig wasp mutualisms. Manuscript in preparation. [TODO: confirm author list and update when submitted]{.placeholder}
+-   Manuscript source: [GitHub repository](https://github.com/kquinteros/fig-community-florida-manuscript)
+-   Blog: [Mapping *Ficus aurea* and *Ficus citrifolia* in Florida State Parks](../../posts/2025-10-27-map-dist/2025-10-27.qmd)
+-   [TODO: add data accessions (e.g., GenBank COI, SRA) when available]{.placeholder}

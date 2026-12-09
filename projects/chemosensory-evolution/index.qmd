@@ -1,0 +1,48 @@
+---
+title: "Chemosensory Gene Evolution in Fig Wasps"
+description: "Fig wasps find their host figs by scent, detected by chemosensory genes in the antennae. Using comparative genomics and transcriptomics, this NSF-funded project investigates how ecology, host specialization, and population history shape the evolution of chemosensory gene families in fig wasps."
+date: "2024-06-01"
+categories: [Comparative Genomics, Transcriptomics, Chemosensory Genes, Pegoscapus]
+image: genome.png
+---
+
+::: project-facts
+**Study system:** Fig wasps (Chalcidoidea) associated with figs (*Ficus*), including *Pegoscapus* pollinators\
+**Approach:** Comparative genomics and transcriptomics of chemosensory gene families\
+**Funding:** National Science Foundation Postdoctoral Research Fellowship in Biology (2022–2024) [TODO: add award number if you want it listed]{.placeholder}\
+**Lab:** Department of Biology, University of Maryland [TODO: confirm lab and mentor wording]{.placeholder}\
+**Stage:** Manuscript in preparation [TODO: confirm]{.placeholder}
+:::
+
+## Research question
+
+Floral fragrance detection is a complex trait that mediates many interactions between plants and insects. In insects, chemosensory gene families expressed in the antennae, such as odorant receptors, gustatory receptors, ionotropic receptors, odorant-binding proteins, and chemosensory proteins, take part in recognizing floral scents. [TODO: confirm which gene families you study]{.placeholder} In the fig–fig wasp mutualism, female wasps locate receptive figs of the right species using scent, so the genes that detect those signals are central to host specificity. This project asks **which ecological factors generate and maintain variation in the genes that fig wasps use to detect their hosts.**
+
+## Aims
+
+1.  **Convergence.** Examine chemosensory gene family copy number variation (CNV) in a comparative, community context to test whether convergent attraction to the same host fragrance is reflected at the genomic level.
+2.  **Specialization.** Compare chemosensory CNVs between specialist wasps associated with a single fig species and generalists associated with two to four hosts.
+3.  **Population history.** Combine CNV and genome architecture analyses with estimates of effective population size to ask how fig wasp population dynamics have affected chemosensory gene family evolution.
+
+## Data and methods
+
+-   **Transcriptomics.** [TODO: describe the RNA-seq data, e.g., species, tissues (antennae vs. body), sexes, replicates, sequencing platform]{.placeholder}
+-   **Gene family annotation.** [TODO: describe how chemosensory genes were identified and curated, e.g., BITACORA or HMM-based searches]{.placeholder}
+-   **Genomic resources.** Fig wasp reference genomes, including the *Pegoscapus hoffmeyeri* sp. A assembly ([see Genomic Adaptation in Fig Wasps](../fig-wasp-genomics/index.qmd)). [TODO: list other genomes used]{.placeholder}
+-   **Analyses.** [TODO: add analyses, e.g., differential expression, gene family size evolution (CAFE), tests of selection, phylogenetic comparative methods]{.placeholder}
+-   **Workflows.** Modular analysis pipelines in R and Python run with Snakemake; deep-learning variant calling with DeepVariant. [TODO: confirm which of these belong to this project]{.placeholder}
+
+## Key findings
+
+-   [TODO: add main results, e.g., gene family sizes, antenna-biased genes, differences between specialists and generalists]{.placeholder}
+
+## Why it matters
+
+Host recognition by scent is what keeps fig and wasp species matched. Understanding how the genes behind scent detection evolve, and whether they change when wasps switch or share hosts, links genome evolution to the ecology of one of the most specialized plant–insect mutualisms. The same questions apply to other insects that rely on plant volatiles, including pollinators and herbivores.
+
+## Outputs
+
+-   [TODO: add manuscript or preprint, data accessions, and code links]{.placeholder}
+-   Related: [Genomic Adaptation in Fig Wasps](../fig-wasp-genomics/index.qmd) and [Chemical Ecology of Figs](../chemical_ecology/index.qmd)
+
+<small>Header image credit: © [majcot](https://stock.adobe.com) – stock.adobe.com</small>

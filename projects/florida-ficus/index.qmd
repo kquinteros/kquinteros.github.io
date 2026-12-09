@@ -1,0 +1,49 @@
+---
+title: "Population Genomics of Florida's Native Figs"
+description: "*Ficus aurea* and *Ficus citrifolia*, the two figs native to the United States, form a species complex. Combining new field collections in Florida State Parks with DNA from herbarium specimens, some about a century old, this project studies their population structure and species boundaries."
+date: "2025-11-03"
+categories: [Population Genomics, Museum Genomics, Ficus, Florida]
+image: ficus-figs.jpg
+---
+
+::: project-facts
+**Study system:** *Ficus aurea* and *Ficus citrifolia*\
+**Region:** Florida [TODO: add any other regions sampled]{.placeholder}\
+**Approach:** Population genomics using fresh field collections and historical herbarium specimens\
+**Stage:** Ongoing (postdoctoral research, University of Maryland)\
+**Collaborators:** [TODO: list collaborators, lab, and herbaria; specimens include material from the Smithsonian National Museum of Natural History]{.placeholder}\
+**Funding:** [TODO: add funding source if appropriate]{.placeholder}
+:::
+
+## Research question
+
+*Ficus aurea* and *Ficus citrifolia* are the two fig species native to the United States. They form a species complex, so we expect strong population structure and possibly additional, unrecognized species. This project asks how genetic diversity is structured within and between these two figs in Florida, and where the boundaries between species lie. [TODO: add any specific hypotheses, e.g., about the role of pollinators or historical changes in range]{.placeholder}
+
+## Approach
+
+We combine two sources of samples. New field collections from Florida State Parks give geo-referenced individuals from present-day populations. Herbarium specimens, some about a century old, extend sampling back in time and across a wider area than we can collect today. Because DNA from old specimens is degraded, a large part of the project has been developing reliable lab methods for historical DNA.
+
+## Data and methods
+
+-   **Field sampling.** Geo-referenced collections of *F. aurea* and *F. citrifolia* in Florida State Parks, mapped in R using public state and park boundary data ([see the blog post](../../posts/2025-10-27-map-dist/2025-10-27.qmd)).
+-   **Herbarium DNA.** DNA extraction from historical herbarium leaves with a modified Qiagen DNeasy Plant Mini protocol, and Illumina library construction with the B.E.S.T. protocol, designed for degraded DNA. We modified it to use NEB Q5U polymerase, which does not stall at uracils produced by DNA damage ([see the blog post](../../posts/2025-11-03-best-lib/2025-11-03.qmd)).
+-   **Reference-quality DNA.** High-molecular-weight DNA extraction from *Ficus* leaves and fig wasps for long-read sequencing ([see the blog post](../../posts/2025-10-29-hmw-DNA/2025-10-29-p2.qmd)), and testing of an in-house chromosome conformation capture protocol (DLO Hi-C) ([see the blog post](../../posts/2025-11-04-DLo-HiC/2025-11-04.qmd)). [TODO: confirm whether these are for reference genomes for this project]{.placeholder}
+-   **Genomic analyses.** [TODO: add planned sequencing strategy and analyses, e.g., population structure, phylogenomics, species delimitation, demographic history]{.placeholder}
+
+## Progress and early results
+
+-   We have mapped geo-referenced individuals of both species across Florida State Parks.
+-   We have extracted DNA and built Illumina libraries from herbarium specimens, including some about a century old, and are testing how DNA and library yields relate to specimen age.
+-   Whole-genome resequencing of 12 fig individuals separated the two species and identified one *F. aurea* individual with about 16% *F. citrifolia* ancestry ([see Cryptic Fig Wasp Diversity in Florida](../florida-fig-wasps/index.qmd)).
+-   [TODO: add results as they become available]{.placeholder}
+
+## Why it matters
+
+Resolving species boundaries in the *F. aurea* and *F. citrifolia* complex is needed to understand the diversity of figs native to the United States and of the wasps that pollinate them. Herbarium collections make it possible to sample populations across space and time that would be difficult or impossible to collect today. The lab methods developed here for degraded DNA are also useful for other museum-based plant genomics. [TODO: add conservation or ecological relevance if applicable]{.placeholder}
+
+## Outputs
+
+-   Blog: [Mapping *Ficus aurea* and *Ficus citrifolia* in Florida State Parks](../../posts/2025-10-27-map-dist/2025-10-27.qmd)
+-   Blog: [DNA extraction and B.E.S.T. library construction from herbarium *Ficus* leaves](../../posts/2025-11-03-best-lib/2025-11-03.qmd)
+-   Blog: [Extracting high-molecular-weight DNA from *Ficus* leaves and fig wasps](../../posts/2025-10-29-hmw-DNA/2025-10-29-p2.qmd)
+-   [TODO: add publications, data, and code as they become available]{.placeholder}

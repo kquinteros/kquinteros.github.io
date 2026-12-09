@@ -1,0 +1,49 @@
+---
+title: "Pollinator Diversity and Host Specificity Across Neotropical Figs"
+description: "The classic view of figs and fig wasps is one pollinator species per fig species. Using ultraconserved elements (UCEs) and high-throughput sequencing of figs and their pollinators across Mexico and Central America, this project tests how often that one-to-one rule holds, and how pollinators are shared and replaced across fig species and geographic space."
+date: "2022-08-01"
+categories: [Phylogenomics, Co-diversification, UCEs, Ficus, Pegoscapus]
+image: fig-communities.jpg
+---
+
+::: project-facts
+**Study system:** Neotropical figs (*Ficus* subgenera *Urostigma* and *Pharmacosycea*) [TODO: confirm taxonomic rank and number of species sampled]{.placeholder} and their pollinators (*Pegoscapus* and *Tetrapus*)\
+**Region:** Mexico and Central America\
+**Approach:** Phylogenomics of both partners using ultraconserved elements (UCEs); comparison of host and pollinator trees\
+**Stage:** A chapter of my PhD dissertation; manuscript in preparation [TODO: confirm status]{.placeholder}\
+**Collaborators:** [TODO: list collaborators and lab affiliations]{.placeholder}
+:::
+
+## Research question
+
+Figs and their pollinating wasps are a textbook example of reciprocal specificity: each fig species is thought to be pollinated by its own wasp species, and each wasp to depend on a single fig host. Growing evidence shows that this "one-to-one rule" is often broken, with pollinators shared among co-occurring figs, or with several pollinator species on one fig. This project asks how common these departures are across a community of Neotropical figs, and whether reciprocal specificity holds across geographic space or pollinator species turn over among fig populations and regions.
+
+## Approach
+
+We collected figs and the pollinators that emerge from them at many sites across Mexico and Central America, covering a large part of the range of Neotropical *Ficus*. We built phylogenies for both partners from ultraconserved element (UCE) data and compared them to identify which wasp lineages pollinate which fig species, where pollinators are shared, and where one fig hosts more than one pollinator lineage.
+
+![Left: collection sites across Mexico and Central America; the inset shows the typical range of Neotropical *Ficus*. Right: phylogenies of Neotropical figs (*Urostigma* and *Pharmacosycea*) and their pollinating wasps (*Pegoscapus* and *Tetrapus*), with lines linking each fig to the pollinator lineages reared from it.](fig-communities.jpg){fig-align="center" width="100%"}
+
+## Data and methods
+
+-   Field collections of figs and emerging pollinator wasps from sites across Mexico and Central America.
+-   Ultraconserved element (UCE) sequencing of fig and wasp samples. [TODO: confirm probe sets, number of loci, and number of samples for each partner]{.placeholder}
+-   Phylogenetic inference for both figs and wasps. [TODO: name the software and models used]{.placeholder}
+-   Species delimitation of pollinator lineages, and host–pollinator association mapping between the two trees (tanglegram). [TODO: confirm species-delimitation and cophylogeny methods]{.placeholder}
+
+## Key findings
+
+-   The host–pollinator associations (figure above) include departures from a strict one-to-one pattern, with some fig species linked to more than one pollinator lineage and some pollinator lineages linked to more than one fig species. [TODO: confirm and give counts]{.placeholder}
+-   Host–pollinator associations change across space and time, suggesting that highly specific relationships can break down with environmental or evolutionary shifts.
+-   Host switching and pollinator sharing are common, which makes gene flow between *Ficus* species possible.
+-   Several pollinator lineages are not yet formally described and are currently recognized only as numbered species (for example, *Pegoscapus* sp. 1–13).
+-   [TODO: summarize the main quantitative results, e.g., the proportion of fig species with more than one pollinator, the amount of pollinator sharing, and how pollinators turn over across regions]{.placeholder}
+
+## Why it matters
+
+If pollinators are routinely shared or replaced, gene flow between fig species becomes possible, and host switching can be an important route to diversification in the mutualism. Measuring how far reciprocal specificity holds across species and across space is a first step toward understanding how fig and wasp diversity is generated and maintained. This project connects directly to my work on [hybrid figs and floral scent](../chemical_ecology/index.qmd) and on [comparative phylogeography](../phylogeography/index.qmd).
+
+## Outputs
+
+-   Quinteros K (2022). *An integrated approach to studying the coevolution of the fig and fig-wasp mutualism.* PhD dissertation, Iowa State University. <https://doi.org/10.31274/td-20240329-59>
+-   [TODO: add the manuscript or preprint citation, a link to the related blog post once it is published, and links to data or code]{.placeholder}
