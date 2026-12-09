@@ -8,59 +8,163 @@
 <title>Kevin Quinteros</title>
 <link>https://kquinteros.github.io/projects.html</link>
 <atom:link href="https://kquinteros.github.io/projects.xml" rel="self" type="application/rss+xml"/>
-<description></description>
+<description>Research on the ecology, evolution, and genomics of the fig and fig wasp mutualism.</description>
 <generator>quarto-1.8.24</generator>
-<lastBuildDate>Mon, 27 Oct 2025 04:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 15 Aug 2025 04:00:00 GMT</lastBuildDate>
 <item>
   <title>Genomic Adaptation in Fig Wasps</title>
   <dc:creator>Kevin Quinteros</dc:creator>
-  <link>https://kquinteros.github.io/projects/Test/project1.html</link>
+  <link>https://kquinteros.github.io/projects/fig-wasp-genomics/</link>
   <description><![CDATA[ 
 
 
 
 
 
-<section id="overview" class="level3">
-<h3 class="anchored" data-anchor-id="overview">Overview</h3>
-<p>This project investigates genomic divergence in <em>Pegoscapus</em> fig wasps and how it contributes to adaptation and speciation.</p>
+<div class="project-facts">
+<p><strong>Study system:</strong> <em>Pegoscapus hoffmeyeri</em> sp. A, obligate pollinator of <em>Ficus obtusifolia</em><br>
+<strong>Approach:</strong> Genome assembly and annotation, transposable element (TE) analysis, and molecular evolution<br>
+<strong>Stage:</strong> Published in <em>Genome Biology and Evolution</em> (<a href="https://doi.org/10.1093/gbe/evaf158">Zhao, Quinteros &amp; Machado 2025</a>); ongoing population genomics <span class="placeholder">TODO: confirm</span><br>
+<strong>Lab:</strong> Machado Lab, Department of Biology, University of Maryland <span class="placeholder">TODO: confirm wording</span></p>
+</div>
+<section id="research-question" class="level2">
+<h2 class="anchored" data-anchor-id="research-question">Research question</h2>
+<p>Transposable elements (TEs) make up a large part of most eukaryotic genomes, even though they are generally considered harmful. They tend to accumulate in gene-poor regions such as telomeres and pericentromeres, where low recombination limits their harmful effects. What happens when these TE-rich, low-recombination regions are unusually large and contain many genes? This project uses the genome of a Neotropical fig wasp to ask how genome organization shapes the way genes evolve.</p>
 </section>
-<section id="methods" class="level3">
-<h3 class="anchored" data-anchor-id="methods">Methods</h3>
+<section id="approach" class="level2">
+<h2 class="anchored" data-anchor-id="approach">Approach</h2>
+<p>We assembled and annotated the genome of <em>Pegoscapus hoffmeyeri</em> sp. A (511.79 Mbp), mapped the distribution of TEs along each chromosome, and compared nucleotide diversity, protein-coding gene evolution, and gene features between TE-rich regions and the rest of the genome.</p>
+</section>
+<section id="data-and-methods" class="level2">
+<h2 class="anchored" data-anchor-id="data-and-methods">Data and methods</h2>
 <ul>
-<li>Whole-genome sequencing (PacBio HiFi + Illumina)</li>
-<li>Population genomics analyses (π, dXY, F_ST)</li>
-<li>Selection scans across chemosensory genes</li>
+<li>Genome assembly and annotation of <em>P. hoffmeyeri</em> sp. A. <span class="placeholder">TODO: confirm sequencing technologies (e.g., PacBio HiFi, Illumina, Hi-C) and assembly and annotation tools</span></li>
+<li>TE annotation and identification of pericentromeric TE-rich regions.</li>
+<li>Gene completeness assessment with BUSCO (Benchmarking Universal Single-Copy Orthologs).</li>
+<li>Nucleotide diversity and protein-coding sequence evolution compared between TE-rich regions and the rest of the genome.</li>
+<li>Gene composition analyses, including GC content at third codon positions (GC3).</li>
 </ul>
 </section>
-<section id="results" class="level3">
-<h3 class="anchored" data-anchor-id="results">Results</h3>
-<p>[Insert plots or figures here]</p>
+<section id="key-findings" class="level2">
+<h2 class="anchored" data-anchor-id="key-findings">Key findings</h2>
+<ul>
+<li>All chromosomes carry unusually large and continuous pericentromeric TE-rich regions.</li>
+<li>These regions span nearly half (46%) of the genome and contain over 40% of all annotated genes, including 30% of conserved BUSCO genes.</li>
+<li>Low recombination in TE-rich regions produces strongly bimodal patterns of molecular evolution across the genome.</li>
+<li>Nucleotide diversity and protein-coding gene evolution in TE-rich regions are consistent with reduced efficiency of selection, suggestive of strong Hill–Robertson effects.</li>
+<li>Reduced GC3 is the most distinctive feature of genes in TE-rich regions, a pattern that likely results from the absence of GC-biased gene conversion.</li>
+</ul>
+</section>
+<section id="why-it-matters" class="level2">
+<h2 class="anchored" data-anchor-id="why-it-matters">Why it matters</h2>
+<p>The <em>P. hoffmeyeri</em> genome is a striking example of how a compartmentalized genome, with TEs concentrated in large low-recombination regions, can lead to context-dependent gene evolution shaped by common evolutionary forces. Because many genes sit in regions where selection is less efficient, genome organization needs to be considered when testing for adaptation in fig wasps, for example in genes linked to host recognition.</p>
+</section>
+<section id="ongoing-directions" class="level2">
+<h2 class="anchored" data-anchor-id="ongoing-directions">Ongoing directions</h2>
+<p><span class="placeholder">TODO: confirm or edit. The earlier version of this page listed the following planned work:</span></p>
+<ul>
+<li>Population genomics of <em>Pegoscapus</em> fig wasps (π, d<sub>XY</sub>, F<sub>ST</sub>) to study divergence, adaptation, and speciation.</li>
+<li>Selection scans across chemosensory gene families, which may underlie host-fig recognition.</li>
+<li>Whole-genome sequencing with PacBio HiFi and Illumina.</li>
+</ul>
+</section>
+<section id="outputs" class="level2">
+<h2 class="anchored" data-anchor-id="outputs">Outputs</h2>
+<ul>
+<li>Zhao Z, Quinteros K, Machado CA (2025). Evolutionary consequences of unusually large pericentric TE-rich regions in the genome of a Neotropical fig wasp. <em>Genome Biology and Evolution</em> 17(9): evaf158. <a href="https://doi.org/10.1093/gbe/evaf158" class="uri">https://doi.org/10.1093/gbe/evaf158</a></li>
+<li>Related lab methods: <a href="../../posts/2025-10-29-hmw-DNA/2025-10-29-p2.html">High-molecular-weight DNA extraction from <em>Ficus</em> leaves and fig wasps</a> and <a href="../../posts/2025-11-04-DLo-HiC/2025-11-04.html">DLO Hi-C protocol</a></li>
+<li><span class="placeholder">TODO: add data accessions (e.g., NCBI BioProject) and links to code</span></li>
+</ul>
 
 
 </section>
 
  ]]></description>
-  <guid>https://kquinteros.github.io/projects/Test/project1.html</guid>
-  <pubDate>Mon, 27 Oct 2025 04:00:00 GMT</pubDate>
-  <media:content url="https://kquinteros.github.io/projects/Test/Pegoscapus.png" medium="image" type="image/png" height="150" width="144"/>
+  <category>Genome Assembly</category>
+  <category>Molecular Evolution</category>
+  <category>Transposable Elements</category>
+  <category>Pegoscapus</category>
+  <guid>https://kquinteros.github.io/projects/fig-wasp-genomics/</guid>
+  <pubDate>Fri, 15 Aug 2025 04:00:00 GMT</pubDate>
+  <media:content url="https://kquinteros.github.io/projects/fig-wasp-genomics/Pegoscapus.png" medium="image" type="image/png" height="150" width="144"/>
 </item>
 <item>
   <title>Chemical Ecology of Figs</title>
   <dc:creator>Kevin Quinteros</dc:creator>
-  <link>https://kquinteros.github.io/projects/chemical_ecology/chemical-ecology.html</link>
+  <link>https://kquinteros.github.io/projects/chemical_ecology/</link>
   <description><![CDATA[ 
 
 
 
 
 
+<div class="project-facts">
+<p><strong>Study system:</strong> <em>Ficus maxima</em>, <em>Ficus glabrata</em>, and their hybrids (<em>Ficus</em> section <em>Pharmacosycea</em>)<br>
+<strong>Approach:</strong> Genomic identification of hybrids combined with analysis of floral volatile organic compounds (VOCs)<br>
+<strong>Stage:</strong> A chapter of my PhD dissertation; manuscript in preparation <span class="placeholder">TODO: confirm status</span><br>
+<strong>Collaborators:</strong> <span class="placeholder">TODO: list collaborators and lab affiliations</span><br>
+<strong>Field site:</strong> <span class="placeholder">TODO: add location of field sampling</span></p>
+</div>
+<section id="research-question" class="level2">
+<h2 class="anchored" data-anchor-id="research-question">Research question</h2>
+<p>Receptive figs (<em>Ficus</em>) attract their highly host-specific pollinator wasps (family Agaonidae) using volatile organic chemicals. These chemicals vary in type and concentration among fig species and are thought to drive pollinator specificity. However, host switching and pollinator sharing among figs and wasps are increasingly recognized, and they create opportunities for hybridization between fig species. This project asks: <strong>what do hybrid figs smell like?</strong> If hybrids produce scents that differ from both parents, floral chemistry could affect which pollinators visit them, with consequences for gene flow and speciation in the mutualism.</p>
+</section>
+<section id="approach" class="level2">
+<h2 class="anchored" data-anchor-id="approach">Approach</h2>
+<p>We used genomic data to identify hybrid figs and their parent species, and then collected and compared the volatile chemicals released by receptive figs of each group.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://kquinteros.github.io/projects/chemical_ecology/field-volatile-sampling.jpg" class="img-fluid figure-img" style="width:70.0%"></p>
+<figcaption>Field headspace sampling of volatiles from receptive figs.</figcaption>
+</figure>
+</div>
+</section>
+<section id="data-and-methods" class="level2">
+<h2 class="anchored" data-anchor-id="data-and-methods">Data and methods</h2>
+<ul>
+<li><strong>Hybrid identification.</strong> Genome-wide genetic data from <em>F. maxima</em>, <em>F. glabrata</em>, and putative hybrids, analyzed with genetic clustering (ancestry proportions), hybrid-class assignment (pure parents, F1 hybrids, and backcrosses), and principal component analysis. <span class="placeholder">TODO: confirm the sequencing method and the hybrid-classification software</span></li>
+<li><strong>Volatile collection.</strong> Headspace sampling of volatiles from receptive figs in the field, both on the tree and from detached receptive figs. <span class="placeholder">TODO: confirm sampling method, adsorbent, and sample sizes</span></li>
+<li><strong>Chemical analysis.</strong> <span class="placeholder">TODO: confirm analytical method, e.g., GC-MS, and compound identification approach</span></li>
+<li><strong>Comparisons.</strong> Overlap of compounds among parents and hybrids, and ordination of volatile profiles (principal component analysis and constrained ordination).</li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://kquinteros.github.io/projects/chemical_ecology/fig-volatiles.jpeg" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>Left: field sampling of fig volatiles and a receptive fig.&nbsp;Centre: genetic identification of <em>F. maxima</em>, <em>F. glabrata</em>, F1 hybrids, and backcrosses. Right: compounds shared among parents and hybrids, and ordination of volatile profiles from detached receptive figs.</figcaption>
+</figure>
+</div>
+</section>
+<section id="key-findings" class="level2">
+<h2 class="anchored" data-anchor-id="key-findings">Key findings</h2>
+<ul>
+<li>Genetic data identified hybrids between <em>F. maxima</em> and <em>F. glabrata</em>, including F1 hybrids and backcrosses.</li>
+<li>Hybrids shared many volatile compounds with their parent species.</li>
+<li>Hybrids also produced unique compounds not found in either parent, an example of transgressive trait expression.</li>
+<li>Volatile profiles separated the two parent species and the hybrids in ordination space.</li>
+<li><span class="placeholder">TODO: add key numbers, e.g., total compounds detected and the number unique to hybrids</span></li>
+</ul>
+</section>
+<section id="why-it-matters" class="level2">
+<h2 class="anchored" data-anchor-id="why-it-matters">Why it matters</h2>
+<p>The presence of novel compounds in hybrids suggests that the flexibility of certain biosynthetic enzymes may allow hybrids to produce new chemical scents. Because scent is a key signal for pollinator attraction, hybrid scent could change which wasps visit a fig, either reinforcing barriers between fig species or opening new routes for pollinator sharing. Future research integrating genetics and chemical composition may explain fig and wasp specificity and the evolution of speciation in this pollination mutualism.</p>
+</section>
+<section id="outputs" class="level2">
+<h2 class="anchored" data-anchor-id="outputs">Outputs</h2>
+<ul>
+<li>Quinteros K (2022). <em>An integrated approach to studying the coevolution of the fig and fig-wasp mutualism.</em> PhD dissertation, Iowa State University. <a href="https://doi.org/10.31274/td-20240329-59" class="uri">https://doi.org/10.31274/td-20240329-59</a></li>
+<li><span class="placeholder">TODO: add manuscript or preprint citation and links to data or code</span></li>
+</ul>
 
 
+</section>
 
  ]]></description>
-  <guid>https://kquinteros.github.io/projects/chemical_ecology/chemical-ecology.html</guid>
-  <pubDate>Mon, 27 Oct 2025 04:00:00 GMT</pubDate>
+  <category>Chemical Ecology</category>
+  <category>Hybridization</category>
+  <category>Floral Volatiles</category>
+  <category>Ficus</category>
+  <guid>https://kquinteros.github.io/projects/chemical_ecology/</guid>
+  <pubDate>Tue, 02 Aug 2022 04:00:00 GMT</pubDate>
   <media:content url="https://kquinteros.github.io/projects/chemical_ecology/fig-volatiles.jpeg" medium="image" type="image/jpeg"/>
 </item>
 </channel>

@@ -21,6 +21,55 @@
     "text": "Welcome!\nI’m Kevin Quinteros, a postdoctoral researcher studying the relationships between plants and insects. My work combines field ecology and genomic approaches to uncover how coevolution shapes the diversity of life we see today. By investigating the ecological and evolutionary processes that generate and maintain these interactions, I aim to shed light on the mechanisms driving adaptation, specialization, and speciation in plant-insect systems.\nSkills & Expertise\n\nMolecular Ecology and Genomics\nPhylogenetics and Population Genomics\nData Visualization and Statistical Analysis in R\nScience communication and Mentoring"
   },
   {
+    "objectID": "projects/chemical_ecology/index.html",
+    "href": "projects/chemical_ecology/index.html",
+    "title": "Chemical Ecology of Figs",
+    "section": "",
+    "text": "Study system: Ficus maxima, Ficus glabrata, and their hybrids (Ficus section Pharmacosycea)\nApproach: Genomic identification of hybrids combined with analysis of floral volatile organic compounds (VOCs)\nStage: A chapter of my PhD dissertation; manuscript in preparation TODO: confirm status\nCollaborators: TODO: list collaborators and lab affiliations\nField site: TODO: add location of field sampling"
+  },
+  {
+    "objectID": "projects/chemical_ecology/index.html#research-question",
+    "href": "projects/chemical_ecology/index.html#research-question",
+    "title": "Chemical Ecology of Figs",
+    "section": "Research question",
+    "text": "Research question\nReceptive figs (Ficus) attract their highly host-specific pollinator wasps (family Agaonidae) using volatile organic chemicals. These chemicals vary in type and concentration among fig species and are thought to drive pollinator specificity. However, host switching and pollinator sharing among figs and wasps are increasingly recognized, and they create opportunities for hybridization between fig species. This project asks: what do hybrid figs smell like? If hybrids produce scents that differ from both parents, floral chemistry could affect which pollinators visit them, with consequences for gene flow and speciation in the mutualism."
+  },
+  {
+    "objectID": "projects/chemical_ecology/index.html#approach",
+    "href": "projects/chemical_ecology/index.html#approach",
+    "title": "Chemical Ecology of Figs",
+    "section": "Approach",
+    "text": "Approach\nWe used genomic data to identify hybrid figs and their parent species, and then collected and compared the volatile chemicals released by receptive figs of each group.\n\n\n\nField headspace sampling of volatiles from receptive figs."
+  },
+  {
+    "objectID": "projects/chemical_ecology/index.html#data-and-methods",
+    "href": "projects/chemical_ecology/index.html#data-and-methods",
+    "title": "Chemical Ecology of Figs",
+    "section": "Data and methods",
+    "text": "Data and methods\n\nHybrid identification. Genome-wide genetic data from F. maxima, F. glabrata, and putative hybrids, analyzed with genetic clustering (ancestry proportions), hybrid-class assignment (pure parents, F1 hybrids, and backcrosses), and principal component analysis. TODO: confirm the sequencing method and the hybrid-classification software\nVolatile collection. Headspace sampling of volatiles from receptive figs in the field, both on the tree and from detached receptive figs. TODO: confirm sampling method, adsorbent, and sample sizes\nChemical analysis. TODO: confirm analytical method, e.g., GC-MS, and compound identification approach\nComparisons. Overlap of compounds among parents and hybrids, and ordination of volatile profiles (principal component analysis and constrained ordination).\n\n\n\n\nLeft: field sampling of fig volatiles and a receptive fig. Centre: genetic identification of F. maxima, F. glabrata, F1 hybrids, and backcrosses. Right: compounds shared among parents and hybrids, and ordination of volatile profiles from detached receptive figs."
+  },
+  {
+    "objectID": "projects/chemical_ecology/index.html#key-findings",
+    "href": "projects/chemical_ecology/index.html#key-findings",
+    "title": "Chemical Ecology of Figs",
+    "section": "Key findings",
+    "text": "Key findings\n\nGenetic data identified hybrids between F. maxima and F. glabrata, including F1 hybrids and backcrosses.\nHybrids shared many volatile compounds with their parent species.\nHybrids also produced unique compounds not found in either parent, an example of transgressive trait expression.\nVolatile profiles separated the two parent species and the hybrids in ordination space.\nTODO: add key numbers, e.g., total compounds detected and the number unique to hybrids"
+  },
+  {
+    "objectID": "projects/chemical_ecology/index.html#why-it-matters",
+    "href": "projects/chemical_ecology/index.html#why-it-matters",
+    "title": "Chemical Ecology of Figs",
+    "section": "Why it matters",
+    "text": "Why it matters\nThe presence of novel compounds in hybrids suggests that the flexibility of certain biosynthetic enzymes may allow hybrids to produce new chemical scents. Because scent is a key signal for pollinator attraction, hybrid scent could change which wasps visit a fig, either reinforcing barriers between fig species or opening new routes for pollinator sharing. Future research integrating genetics and chemical composition may explain fig and wasp specificity and the evolution of speciation in this pollination mutualism."
+  },
+  {
+    "objectID": "projects/chemical_ecology/index.html#outputs",
+    "href": "projects/chemical_ecology/index.html#outputs",
+    "title": "Chemical Ecology of Figs",
+    "section": "Outputs",
+    "text": "Outputs\n\nQuinteros K (2022). An integrated approach to studying the coevolution of the fig and fig-wasp mutualism. PhD dissertation, Iowa State University. https://doi.org/10.31274/td-20240329-59\nTODO: add manuscript or preprint citation and links to data or code"
+  },
+  {
     "objectID": "posts/2025-10-01-new-web/2025-10-01.html",
     "href": "posts/2025-10-01-new-web/2025-10-01.html",
     "title": "New Website!",
@@ -231,18 +280,67 @@
     "text": "Notes\nGeneration of MmeI Half-Linkers To phosphorylate and anneal paired oligonucleotides to generate MmeI half-linkers. This have to be done separately for each half linker.\nReagents:\n- Paired oligonucleotides (top and bottom) - T4 Polynucleotide Kinase (T4 PNK; NEB)\n- 10× T4 PNK Buffer (NEB)\n- ATP (as required by buffer formulation)\nProcedure:\n1. Mix paired oligonucleotides with T4 PNK and 10× PNK buffer according to manufacturer’s instructions.\n2. Incubate the reaction at 37 °C for 30 min to phosphorylate the oligos.\n3. Place the reaction in a thermocycler and anneal using the following program:\n- 95 °C for 5 min\n- Gradual cooling to 25 °C at a rate of 5 °C per minute\n4. Store annealed half-linkers at –20 °C until use.\npost image credit: © majcot - stock.adobe.com"
   },
   {
-    "objectID": "projects/Test/project1.html",
-    "href": "projects/Test/project1.html",
+    "objectID": "projects/fig-wasp-genomics/index.html",
+    "href": "projects/fig-wasp-genomics/index.html",
     "title": "Genomic Adaptation in Fig Wasps",
     "section": "",
-    "text": "Overview\nThis project investigates genomic divergence in Pegoscapus fig wasps and how it contributes to adaptation and speciation.\n\n\nMethods\n\nWhole-genome sequencing (PacBio HiFi + Illumina)\nPopulation genomics analyses (π, dXY, F_ST)\nSelection scans across chemosensory genes\n\n\n\nResults\n[Insert plots or figures here]"
+    "text": "Study system: Pegoscapus hoffmeyeri sp. A, obligate pollinator of Ficus obtusifolia\nApproach: Genome assembly and annotation, transposable element (TE) analysis, and molecular evolution\nStage: Published in Genome Biology and Evolution (Zhao, Quinteros & Machado 2025); ongoing population genomics TODO: confirm\nLab: Machado Lab, Department of Biology, University of Maryland TODO: confirm wording"
+  },
+  {
+    "objectID": "projects/fig-wasp-genomics/index.html#research-question",
+    "href": "projects/fig-wasp-genomics/index.html#research-question",
+    "title": "Genomic Adaptation in Fig Wasps",
+    "section": "Research question",
+    "text": "Research question\nTransposable elements (TEs) make up a large part of most eukaryotic genomes, even though they are generally considered harmful. They tend to accumulate in gene-poor regions such as telomeres and pericentromeres, where low recombination limits their harmful effects. What happens when these TE-rich, low-recombination regions are unusually large and contain many genes? This project uses the genome of a Neotropical fig wasp to ask how genome organization shapes the way genes evolve."
+  },
+  {
+    "objectID": "projects/fig-wasp-genomics/index.html#approach",
+    "href": "projects/fig-wasp-genomics/index.html#approach",
+    "title": "Genomic Adaptation in Fig Wasps",
+    "section": "Approach",
+    "text": "Approach\nWe assembled and annotated the genome of Pegoscapus hoffmeyeri sp. A (511.79 Mbp), mapped the distribution of TEs along each chromosome, and compared nucleotide diversity, protein-coding gene evolution, and gene features between TE-rich regions and the rest of the genome."
+  },
+  {
+    "objectID": "projects/fig-wasp-genomics/index.html#data-and-methods",
+    "href": "projects/fig-wasp-genomics/index.html#data-and-methods",
+    "title": "Genomic Adaptation in Fig Wasps",
+    "section": "Data and methods",
+    "text": "Data and methods\n\nGenome assembly and annotation of P. hoffmeyeri sp. A. TODO: confirm sequencing technologies (e.g., PacBio HiFi, Illumina, Hi-C) and assembly and annotation tools\nTE annotation and identification of pericentromeric TE-rich regions.\nGene completeness assessment with BUSCO (Benchmarking Universal Single-Copy Orthologs).\nNucleotide diversity and protein-coding sequence evolution compared between TE-rich regions and the rest of the genome.\nGene composition analyses, including GC content at third codon positions (GC3)."
+  },
+  {
+    "objectID": "projects/fig-wasp-genomics/index.html#key-findings",
+    "href": "projects/fig-wasp-genomics/index.html#key-findings",
+    "title": "Genomic Adaptation in Fig Wasps",
+    "section": "Key findings",
+    "text": "Key findings\n\nAll chromosomes carry unusually large and continuous pericentromeric TE-rich regions.\nThese regions span nearly half (46%) of the genome and contain over 40% of all annotated genes, including 30% of conserved BUSCO genes.\nLow recombination in TE-rich regions produces strongly bimodal patterns of molecular evolution across the genome.\nNucleotide diversity and protein-coding gene evolution in TE-rich regions are consistent with reduced efficiency of selection, suggestive of strong Hill–Robertson effects.\nReduced GC3 is the most distinctive feature of genes in TE-rich regions, a pattern that likely results from the absence of GC-biased gene conversion."
+  },
+  {
+    "objectID": "projects/fig-wasp-genomics/index.html#why-it-matters",
+    "href": "projects/fig-wasp-genomics/index.html#why-it-matters",
+    "title": "Genomic Adaptation in Fig Wasps",
+    "section": "Why it matters",
+    "text": "Why it matters\nThe P. hoffmeyeri genome is a striking example of how a compartmentalized genome, with TEs concentrated in large low-recombination regions, can lead to context-dependent gene evolution shaped by common evolutionary forces. Because many genes sit in regions where selection is less efficient, genome organization needs to be considered when testing for adaptation in fig wasps, for example in genes linked to host recognition."
+  },
+  {
+    "objectID": "projects/fig-wasp-genomics/index.html#ongoing-directions",
+    "href": "projects/fig-wasp-genomics/index.html#ongoing-directions",
+    "title": "Genomic Adaptation in Fig Wasps",
+    "section": "Ongoing directions",
+    "text": "Ongoing directions\nTODO: confirm or edit. The earlier version of this page listed the following planned work:\n\nPopulation genomics of Pegoscapus fig wasps (π, dXY, FST) to study divergence, adaptation, and speciation.\nSelection scans across chemosensory gene families, which may underlie host-fig recognition.\nWhole-genome sequencing with PacBio HiFi and Illumina."
+  },
+  {
+    "objectID": "projects/fig-wasp-genomics/index.html#outputs",
+    "href": "projects/fig-wasp-genomics/index.html#outputs",
+    "title": "Genomic Adaptation in Fig Wasps",
+    "section": "Outputs",
+    "text": "Outputs\n\nZhao Z, Quinteros K, Machado CA (2025). Evolutionary consequences of unusually large pericentric TE-rich regions in the genome of a Neotropical fig wasp. Genome Biology and Evolution 17(9): evaf158. https://doi.org/10.1093/gbe/evaf158\nRelated lab methods: High-molecular-weight DNA extraction from Ficus leaves and fig wasps and DLO Hi-C protocol\nTODO: add data accessions (e.g., NCBI BioProject) and links to code"
   },
   {
     "objectID": "projects.html",
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Genomic Adaptation in Fig Wasps\n\n\nThis project investigates genomic divergence in Pegoscapus fig wasps and how it contributes to adaptation and speciation.\n\n\n\n\n\nOct 27, 2025\n\n\nKevin Quinteros\n\n\n\n\n\n\n\n\n\n\n\n\nChemical Ecology of Figs\n\n\nReceptive figs (Ficus) attract their highly host-specific pollinator wasps (family Agaonidae) using volatile organic chemicals. These chemicals vary in type and concentration among fig species and are thought to drive pollinator specificity. However, host switching and sharing among figs and wasps are increasingly recognized. We used genomic data to identify hybrid figs and compared the volatile chemicals they release with those of their parent species. Hybrids shared many compounds with their parents but also exhibited unique compounds not found in either parent (transgressive traits). This suggests that the flexibility of certain enzymes may enable hybrids to produce novel chemical scents. Future research integrating genetics and chemical composition may explain fig and wasp specificity and the evolution of speciation in this pollination mutualism.\n\n\n\n\n\nOct 27, 2025\n\n\nKevin Quinteros\n\n\n\n\n\nNo matching items"
+    "text": "My research uses figs (Ficus) and their pollinating fig wasps (Agaonidae) to ask how a tightly coevolved mutualism generates and maintains diversity. The projects below span population genetics, community-level co-diversification, chemical ecology, and genome evolution. Click any project for a full description of the question, approach, findings, and related outputs.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nGenomic Adaptation in Fig Wasps\n\n\n\nGenome Assembly\n\nMolecular Evolution\n\nTransposable Elements\n\nPegoscapus\n\n\n\nThe genome of Pegoscapus hoffmeyeri sp. A, the pollinator of Ficus obtusifolia, reveals unusually large transposable element (TE)-rich regions around the centromeres. Low recombination in these regions shapes how genes evolve across the genome.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChemical Ecology of Figs\n\n\n\nChemical Ecology\n\nHybridization\n\nFloral Volatiles\n\nFicus\n\n\n\nFigs attract their host-specific pollinators with scent. Using genomic data to identify hybrid figs and comparing their floral volatiles with those of the parent species, this project found that hybrids share many compounds with their parents but also produce novel ones.\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "publications.html",
