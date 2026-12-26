@@ -8,9 +8,9 @@
 <title>Kevin Quinteros</title>
 <link>https://kquinteros.github.io/projects.html</link>
 <atom:link href="https://kquinteros.github.io/projects.xml" rel="self" type="application/rss+xml"/>
-<description>Research on the ecology, evolution, and genomics of the fig and fig wasp mutualism.</description>
-<generator>quarto-1.8.24</generator>
-<lastBuildDate>Mon, 23 Nov 2026 08:00:00 GMT</lastBuildDate>
+<description></description>
+<generator>quarto-1.8.26</generator>
+<lastBuildDate>Mon, 23 Nov 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Cryptic Fig Wasp Diversity in Florida</title>
   <dc:creator>Kevin Quinteros</dc:creator>
@@ -89,7 +89,7 @@
   <category>Ficus</category>
   <category>Pegoscapus</category>
   <guid>https://kquinteros.github.io/projects/florida-fig-wasps/</guid>
-  <pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
+  <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
   <media:content url="https://kquinteros.github.io/projects/florida-fig-wasps/idarnes-close-up.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -154,7 +154,7 @@
   <category>Ficus</category>
   <category>Florida</category>
   <guid>https://kquinteros.github.io/projects/florida-ficus/</guid>
-  <pubDate>Mon, 03 Nov 2025 08:00:00 GMT</pubDate>
+  <pubDate>Mon, 03 Nov 2025 00:00:00 GMT</pubDate>
   <media:content url="https://kquinteros.github.io/projects/florida-ficus/ficus-figs.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -229,7 +229,7 @@
   <category>Transposable Elements</category>
   <category>Pegoscapus</category>
   <guid>https://kquinteros.github.io/projects/fig-wasp-genomics/</guid>
-  <pubDate>Fri, 15 Aug 2025 07:00:00 GMT</pubDate>
+  <pubDate>Fri, 15 Aug 2025 00:00:00 GMT</pubDate>
   <media:content url="https://kquinteros.github.io/projects/fig-wasp-genomics/Pegoscapus.png" medium="image" type="image/png" height="150" width="144"/>
 </item>
 <item>
@@ -296,7 +296,7 @@
   <category>Chemosensory Genes</category>
   <category>Pegoscapus</category>
   <guid>https://kquinteros.github.io/projects/chemosensory-evolution/</guid>
-  <pubDate>Sat, 01 Jun 2024 07:00:00 GMT</pubDate>
+  <pubDate>Sat, 01 Jun 2024 00:00:00 GMT</pubDate>
   <media:content url="https://kquinteros.github.io/projects/chemosensory-evolution/genome.png" medium="image" type="image/png" height="93" width="144"/>
 </item>
 <item>
@@ -371,7 +371,7 @@
   <category>Ficus</category>
   <category>Pegoscapus</category>
   <guid>https://kquinteros.github.io/projects/phylogeography/</guid>
-  <pubDate>Sat, 30 Mar 2024 07:00:00 GMT</pubDate>
+  <pubDate>Sat, 30 Mar 2024 00:00:00 GMT</pubDate>
   <media:content url="https://kquinteros.github.io/projects/phylogeography/fig-phylogeography.jpg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -447,7 +447,7 @@
   <category>Floral Volatiles</category>
   <category>Ficus</category>
   <guid>https://kquinteros.github.io/projects/chemical_ecology/</guid>
-  <pubDate>Tue, 02 Aug 2022 07:00:00 GMT</pubDate>
+  <pubDate>Tue, 02 Aug 2022 00:00:00 GMT</pubDate>
   <media:content url="https://kquinteros.github.io/projects/chemical_ecology/fig-volatiles.jpeg" medium="image" type="image/jpeg"/>
 </item>
 <item>
@@ -521,7 +521,7 @@
   <category>Ficus</category>
   <category>Pegoscapus</category>
   <guid>https://kquinteros.github.io/projects/fig-wasp-communities/</guid>
-  <pubDate>Mon, 01 Aug 2022 07:00:00 GMT</pubDate>
+  <pubDate>Mon, 01 Aug 2022 00:00:00 GMT</pubDate>
   <media:content url="https://kquinteros.github.io/projects/fig-wasp-communities/fig-communities.jpg" medium="image" type="image/jpeg"/>
 </item>
 </channel>
