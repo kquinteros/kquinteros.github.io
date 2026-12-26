@@ -10,7 +10,7 @@
 <atom:link href="https://kquinteros.github.io/blog.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.8.24</generator>
-<lastBuildDate>Tue, 04 Nov 2025 05:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 04 Nov 2025 08:00:00 GMT</lastBuildDate>
 <item>
   <title>Chromosome Conformation Capture (3C): DLO Hi-C</title>
   <dc:creator>Kevin Quinteros</dc:creator>
@@ -498,7 +498,7 @@
   <category>Method</category>
   <category>NGS</category>
   <guid>https://kquinteros.github.io/posts/2025-11-04-DLo-HiC/2025-11-04.html</guid>
-  <pubDate>Tue, 04 Nov 2025 05:00:00 GMT</pubDate>
+  <pubDate>Tue, 04 Nov 2025 08:00:00 GMT</pubDate>
   <media:content url="https://kquinteros.github.io/images/Genome_AdobeStock_277779914.png" medium="image" type="image/png" height="93" width="144"/>
 </item>
 <item>
@@ -1643,7 +1643,7 @@ font-style: inherit;">theme_minimal</span>()</span></code></pre></div></div>
   <category>NGS</category>
   <category>R</category>
   <guid>https://kquinteros.github.io/posts/2025-11-03-best-lib/2025-11-03.html</guid>
-  <pubDate>Mon, 03 Nov 2025 05:00:00 GMT</pubDate>
+  <pubDate>Mon, 03 Nov 2025 08:00:00 GMT</pubDate>
   <media:content url="https://kquinteros.github.io/images/DNA-color-AdobeStock_533862779.png" medium="image" type="image/png" height="144" width="144"/>
 </item>
 <item>
@@ -1722,7 +1722,7 @@ font-style: inherit;">theme_minimal</span>()</span></code></pre></div></div>
   <category>NGS</category>
   <category>Genomics</category>
   <guid>https://kquinteros.github.io/posts/2025-10-29-hmw-DNA/2025-10-29-p2.html</guid>
-  <pubDate>Wed, 29 Oct 2025 04:00:00 GMT</pubDate>
+  <pubDate>Wed, 29 Oct 2025 07:00:00 GMT</pubDate>
   <media:content url="https://kquinteros.github.io/images/DNA-color-AdobeStock_533862779.png" medium="image" type="image/png" height="144" width="144"/>
 </item>
 <item>
@@ -1747,7 +1747,7 @@ font-style: inherit;">theme_minimal</span>()</span></code></pre></div></div>
  ]]></description>
   <category>Misc.</category>
   <guid>https://kquinteros.github.io/posts/2025-10-01-new-web/2025-10-01.html</guid>
-  <pubDate>Wed, 01 Oct 2025 04:00:00 GMT</pubDate>
+  <pubDate>Wed, 01 Oct 2025 07:00:00 GMT</pubDate>
   <media:content url="https://kquinteros.github.io/images/Misc_AdobeStock_670426441.png" medium="image" type="image/png" height="144" width="144"/>
 </item>
 <item>
@@ -2569,7 +2569,7 @@ font-style: inherit;">"Darjeeling1"</span>))</span>
   <category>Spatial Analysis</category>
   <category>R</category>
   <guid>https://kquinteros.github.io/posts/2025-10-27-map-dist/2025-10-27.html</guid>
-  <pubDate>Fri, 18 Jul 2025 04:00:00 GMT</pubDate>
+  <pubDate>Fri, 18 Jul 2025 07:00:00 GMT</pubDate>
   <media:content url="https://kquinteros.github.io/posts/2025-10-27-map-dist/Estero_Bay_Preserve_State_Park_map.png" medium="image" type="image/png" height="144" width="144"/>
 </item>
 </channel>
