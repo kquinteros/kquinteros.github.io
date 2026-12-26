@@ -9,14 +9,14 @@ image: genome.png
 ::: project-facts
 **Study system:** Fig wasps (Chalcidoidea) associated with figs (*Ficus*), including *Pegoscapus* pollinators\
 **Approach:** Comparative genomics and transcriptomics of chemosensory gene families\
-**Funding:** National Science Foundation Postdoctoral Research Fellowship in Biology (2022–2024) [TODO: add award number if you want it listed]{.placeholder}\
-**Lab:** Department of Biology, University of Maryland [TODO: confirm lab and mentor wording]{.placeholder}\
-**Stage:** Manuscript in preparation [TODO: confirm]{.placeholder}
+**Funding:** National Science Foundation Postdoctoral Research Fellowship in Biology (2022–2024)\
+**Lab:** Department of Biology, University of Maryland, College Park, Carlos Machado Lab\
+**Stage:** Manuscript in preparation
 :::
 
 ## Research question
 
-Floral fragrance detection is a complex trait that mediates many interactions between plants and insects. In insects, chemosensory gene families expressed in the antennae, such as odorant receptors, gustatory receptors, ionotropic receptors, odorant-binding proteins, and chemosensory proteins, take part in recognizing floral scents. [TODO: confirm which gene families you study]{.placeholder} In the fig–fig wasp mutualism, female wasps locate receptive figs of the right species using scent, so the genes that detect those signals are central to host specificity. This project asks **which ecological factors generate and maintain variation in the genes that fig wasps use to detect their hosts.**
+Floral fragrance detection is a complex trait that mediates many interactions between plants and insects. In insects, chemosensory gene families expressed in the antennae, such as odorant receptors, gustatory receptors, ionotropic receptors, odorant-binding proteins, and chemosensory proteins, take part in recognizing floral scents. In the fig–fig wasp mutualism, female wasps locate receptive figs of the right species using scent, so the genes that detect those signals are central to host specificity. **This project asks how differences in life-history strategy influence the origin and maintenance of variation in the chemosensory genes that fig wasps use to detect their host figs.**
 
 ## Aims
 
@@ -26,15 +26,14 @@ Floral fragrance detection is a complex trait that mediates many interactions be
 
 ## Data and methods
 
--   **Transcriptomics.** [TODO: describe the RNA-seq data, e.g., species, tissues (antennae vs. body), sexes, replicates, sequencing platform]{.placeholder}
--   **Gene family annotation.** [TODO: describe how chemosensory genes were identified and curated, e.g., BITACORA or HMM-based searches]{.placeholder}
--   **Genomic resources.** Fig wasp reference genomes, including the *Pegoscapus hoffmeyeri* sp. A assembly ([see Genomic Adaptation in Fig Wasps](../fig-wasp-genomics/index.qmd)). [TODO: list other genomes used]{.placeholder}
--   **Analyses.** [TODO: add analyses, e.g., differential expression, gene family size evolution (CAFE), tests of selection, phylogenetic comparative methods]{.placeholder}
--   **Workflows.** Modular analysis pipelines in R and Python run with Snakemake; deep-learning variant calling with DeepVariant. [TODO: confirm which of these belong to this project]{.placeholder}
+-   **Gene family annotation.** BITACORA or HMM-based searches
+-   **Genomic resources.** Fig wasp reference genomes, including the *Pegoscapus hoffmeyeri* sp. A assembly ([see Genomic Adaptation in Fig Wasps](../fig-wasp-genomics/index.qmd)).
+-   **Analyses.** differential expression, gene family size evolution (CAFE), tests of selection, phylogenetic comparative methods
+-   **Workflows.** Modular analysis pipelines in R and Python run with Snakemake; deep-learning variant calling with DeepVariant.
 
 ## Key findings
 
--   [TODO: add main results, e.g., gene family sizes, antenna-biased genes, differences between specialists and generalists]{.placeholder}
+-   IN-PROGRESS
 
 ## Why it matters
 
@@ -42,7 +41,6 @@ Host recognition by scent is what keeps fig and wasp species matched. Understand
 
 ## Outputs
 
--   [TODO: add manuscript or preprint, data accessions, and code links]{.placeholder}
 -   Related: [Genomic Adaptation in Fig Wasps](../fig-wasp-genomics/index.qmd) and [Chemical Ecology of Figs](../chemical_ecology/index.qmd)
 
 <small>Header image credit: © [majcot](https://stock.adobe.com) – stock.adobe.com</small>

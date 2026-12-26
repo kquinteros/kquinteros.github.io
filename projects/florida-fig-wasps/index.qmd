@@ -10,13 +10,12 @@ image: idarnes-close-up.jpg
 **Study system:** *Ficus aurea*, *F. citrifolia* (and naturalized *F. benghalensis*), their pollinators (*Pegoscapus*, *Eupristina*), and non-pollinating fig wasps (NPFWs)\
 **Region:** Southern Florida, sampled over three years (2024–2026)\
 **Approach:** Field sampling of figs and emerging wasps, community analyses, COI barcoding and phylogenetics, and whole-genome resequencing of the fig hosts\
-**Stage:** Manuscript in preparation (*Evidence of cryptic fig wasp diversity and introgression in Florida's native fig–fig wasp mutualisms*) [TODO: update status when submitted]{.placeholder}\
-**Collaborators:** Wasp identifications with fig wasp taxonomist Fernando Henrique Farache (Instituto Federal Goiano, Brazil) [TODO: add other co-authors and lab]{.placeholder}
+**Stage:** Manuscript in review (*Evidence of cryptic fig wasp diversity and introgression in Florida's native fig–fig wasp mutualisms*)
 :::
 
 ## Research question
 
-In tightly coupled interactions such as mutualisms, cryptic species can hide the true pattern of partner associations and make species interactions and community structure hard to interpret. Florida hosts the only two fig species native to the continental United States, *Ficus aurea* and *F. citrifolia*. Their pollinating and non-pollinating fig wasp communities were described ecologically three to four decades ago, but species boundaries still rest almost entirely on morphology. This project asks: **how many wasp species are really there, how strictly are they tied to each host, and do the two native figs exchange genes?**
+In tightly coupled interactions such as mutualisms, cryptic species can hide the true pattern of partner associations and make species interactions and community structure hard to interpret. Florida hosts the only two fig species native to the continental United States, *Ficus aurea* and *F. citrifolia*. Their pollinating and non-pollinating fig wasp communities were described ecologically three to four decades ago, but species boundaries still rest almost entirely on morphology. This project asks: **how many wasp species are really there, how strictly are they tied to each host, and do the two native figs interbreed?**
 
 ## Approach
 
@@ -48,7 +47,6 @@ Even this small, two-host fig–wasp system holds more cryptic diversity and mor
 
 ## Outputs
 
--   Quinteros K, *et al.* Evidence of cryptic fig wasp diversity and introgression in Florida's native fig–fig wasp mutualisms. Manuscript in preparation. [TODO: confirm author list and update when submitted]{.placeholder}
+-   Quinteros K, *et al.* Evidence of cryptic fig wasp diversity and introgression in Florida's native fig–fig wasp mutualisms. Manuscript in review
 -   Manuscript source: [GitHub repository](https://github.com/kquinteros/fig-community-florida-manuscript)
 -   Blog: [Mapping *Ficus aurea* and *Ficus citrifolia* in Florida State Parks](../../posts/2025-10-27-map-dist/2025-10-27.qmd)
--   [TODO: add data accessions (e.g., GenBank COI, SRA) when available]{.placeholder}

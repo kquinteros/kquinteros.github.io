@@ -29,9 +29,9 @@ Body text. Use `##` for sections and `###` for subsections, with no `**bold**` i
 
 ## Takeaways
 
-- Key point one
-- Key point two
+-   Key point one
+-   Key point two
 
 ## References
 
-- Author et al. (Year). [Title](https://doi.org/...)
+-   Author et al. (Year). [Title](https://doi.org/...)

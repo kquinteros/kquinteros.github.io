@@ -10,8 +10,7 @@ image: fig-phylogeography.jpg
 **Study system:** *Ficus petiolaris* and its pollinating wasp *Pegoscapus* sp.\
 **Region:** Baja California and mainland Mexico, from Sonora to Oaxaca\
 **Approach:** Comparative population genomics and phylogeography\
-**Stage:** Preprint ([Quinteros et al. 2024](https://doi.org/10.22541/au.171178184.46423166/v1)); a chapter of my PhD dissertation\
-**Collaborators:** [TODO: list collaborators and lab affiliations]{.placeholder}
+**Stage:** Preprint ([Quinteros et al. 2024](https://doi.org/10.22541/au.171178184.46423166/v1)); a chapter of my PhD dissertation
 :::
 
 ## Research question
@@ -27,28 +26,26 @@ We sampled populations of the Mexican rock fig, *Ficus petiolaris*, and its poll
 ## Data and methods
 
 -   Field collections of fig and wasp populations across the range (regional groups include Baja California, Coastal and Inland Sonora, Central Mexico, and Southern Oaxaca).
--   Genome-wide SNP data for both partners: reduced-representation (RAD-type) data for *F. petiolaris* and ultraconserved elements (UCEs, assembled with PHYLUCE) for *Pegoscapus*. [TODO: confirm the methods, and add numbers of individuals, populations, and loci]{.placeholder}
+-   Genome-wide SNP data for both partners: reduced-representation (RAD-type) data for *F. petiolaris* and ultraconserved elements (UCEs, assembled with PHYLUCE) for *Pegoscapus*.
 -   Genetic diversity and differentiation within and among populations (expected heterozygosity, F~IS~, pairwise F~ST~).
 -   Population structure with STRUCTURE, snapclust, and principal component analysis, including tests of possible hybrid individuals between genetic clusters.
 -   Lineage trees with SVDquartets, and population graphs to describe connectivity among regions.
 -   Isolation by distance with Mantel tests, compared between the northern and southern phylogroups.
--   [TODO: add any demographic or divergence-time analyses]{.placeholder}
 
 ## Key findings
 
 -   **A shared major barrier.** In both the fig and the wasp, the Trans-Mexican Volcanic Belt separates a northern and a southern phylogroup.
 -   **Different patterns in the north.** Within the northern phylogroup, the fig shows a strong genetic break across the Gulf of California. The wasp shows no genetic structure across a range of about 1,500 km and only weak isolation by distance.
 -   **Different patterns in the south.** In the southern phylogroup, wasp populations show clear genetic differentiation over distances as short as about 300 km.
--   **Partly matching subdivisions.** We define three subspecies-level groups in each partner, but their geographic boundaries only partly coincide. [TODO: confirm wording]{.placeholder}
+-   **Partly matching subdivisions.** We define three subspecies-level groups in each partner, but their geographic boundaries only partly coincide.
 -   **Overall,** range-wide genetic patterns are driven mainly by traits specific to each species rather than by shared barriers or correlated gene flow, despite the close interaction between the two partners.
 
 ## Why it matters
 
-These results show that even obligate partners need not share a common phylogeographic history. Differences in life history and dispersal between a long-lived tree and its short-lived pollinator may be enough to decouple their genetic structure. This matters for how we interpret co-diversification in figs and fig wasps: congruent structure should not be assumed from the strength of the interaction alone. [TODO: optionally add one sentence on implications for speciation or conservation in this system]{.placeholder}
+These results show that even obligate partners need not share a common phylogeographic history. Differences in life history and dispersal between a long-lived tree and its short-lived pollinator may be enough to decouple their genetic structure. This matters for how we interpret co-diversification in figs and fig wasps: congruent structure should not be assumed from the strength of the interaction alone.
 
 ## Outputs
 
 -   Quinteros K, Piatscheck F, Satler J, *et al.* (2024). Comparative phylogeography of Mexican rock fig (*Ficus petiolaris*) and its fig wasp pollinator: Effects of abiotic versus biotic factors. *Authorea* (preprint). <https://doi.org/10.22541/au.171178184.46423166/v1>
 -   Quinteros K (2022). *An integrated approach to studying the coevolution of the fig and fig-wasp mutualism.* PhD dissertation, Iowa State University. <https://doi.org/10.31274/td-20240329-59>
 -   Analysis scripts: [ficus-phylogeography on GitHub](https://github.com/kquinteros/ficus-phylogeography)
--   [TODO: add the journal citation once the preprint is published, and data links (e.g., Dryad, SRA)]{.placeholder}

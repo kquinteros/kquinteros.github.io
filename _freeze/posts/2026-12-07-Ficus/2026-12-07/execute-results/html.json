@@ -1,0 +1,15 @@
+{
+  "hash": "14364edb866e0638cfcf42b3e336c6a6",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\n# Copy me:  mkdir posts/YYYY-MM-DD-short-slug && cp _blog/post-template.qmd posts/YYYY-MM-DD-short-slug/index.qmd\n# Author, ORCID, comments, freeze, TOC and code-fold come from posts/_metadata.yml. Don't repeat them here.\ntitle: \"Does Reciprocal Specificity Hold Across Space? Pollinator Wasp Turnover in Figs\"\ndescription: \"Using ultraconserved element (UCE) data from figs and their pollinator wasps, this study tests whether reciprocal, one-to-one specificity holds across geographic space by quantifying how pollinator wasp species turn over among fig populations and regions.\"\ndate: 2026-12-07               # set to the actual publish day when you flip draft to false\ncategories: [DNA, NGS, Ficus]         # reuse existing ones (see _blog/README.md); add R if the post has R code (RSS feed)\nimage: ../../images/fig_tile_600.png   # or a file inside this post's folder\ndraft: true                    # hidden from the site until set to false\n# resources:                   # uncomment for downloadable files (PDF, CSV) kept in this folder\n#   - my-protocol.pdf\n---\n\n## Overview\n\nWhat this post covers and why it matters, in 2–4 sentences.\n\n## Main Section\n\nBody text. Use `##` for sections and `###` for subsections, with no `**bold**` inside headings.\n\n![Alt text describing the figure](figure.png){fig-align=\"center\" width=\"80%\"}\n\n\n::: {.cell}\n\n```{.r .cell-code}\n# R code goes here. Delete this chunk if the post has none.\n```\n:::\n\n\n## Takeaways\n\n-   Key point one\n-   Key point two\n\n## References\n\n-   Author et al. (Year). [Title](https://doi.org/...)",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

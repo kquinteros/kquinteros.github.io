@@ -291,7 +291,7 @@ PE-adapter 2 `5’-OH–GATCGGAAGAGCACACGTCTGAACTCCAGTCAC–OH-3’` `3’-OH–
 -   [ ] PCR Primers
 
 | PCR Primer 1 | `5’-AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT-3’` |
-|-----------------------------------------------------|-------------------|
+|---------------------------------------------------|---------------------|
 | PCR Primer 2 | `5’-CAAGCAGAAGACGGCATACGAGAT(index)GTGACTGGAGTTCAGACGTGTGCTCTTCCGATC-3’` |
 
 ------------------------------------------------------------------------

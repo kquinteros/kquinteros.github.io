@@ -1,0 +1,35 @@
+---
+title: "Does Reciprocal Specificity Hold Across Space? Pollinator Wasp Turnover in Figs"
+description: "Using ultraconserved element (UCE) data from figs and their pollinator wasps, this study tests whether reciprocal, one-to-one specificity holds across geographic space by quantifying how pollinator wasp species turn over among fig populations and regions."
+date: 2026-12-07               # set to the actual publish day when you flip draft to false
+categories: [DNA, NGS, Ficus]         # reuse existing ones (see _blog/README.md); add R if the post has R code (RSS feed)
+image: ../../images/fig_tile_600.png   # or a file inside this post's folder
+draft: true                    # hidden from the site until set to false
+# resources:                   # uncomment for downloadable files (PDF, CSV) kept in this folder
+#   - my-protocol.pdf
+---
+
+## Overview
+
+What this post covers and why it matters, in 2–4 sentences.
+
+## Main Section
+
+Body text. Use `##` for sections and `###` for subsections, with no `**bold**` inside headings.
+
+![Alt text describing the figure](figure.png){fig-align="center" width="80%"}
+
+```{r}
+#| warning: false
+#| message: false
+# R code goes here. Delete this chunk if the post has none.
+```
+
+## Takeaways
+
+-   Key point one
+-   Key point two
+
+## References
+
+-   Author et al. (Year). [Title](https://doi.org/...)
