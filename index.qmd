@@ -31,7 +31,7 @@ comments: false
 
 **Welcome!**
 
-I’m **Kevin Quinteros**, a postdoctoral researcher studying the relationships between plants and insects. My work combines field ecology and genomic approaches to uncover how coevolution shapes the diversity of life we see today. By investigating the ecological and evolutionary processes that generate and maintain these interactions, I aim to shed light on the mechanisms driving adaptation, specialization, and speciation in plant-insect systems.
+I'm **Kevin Quinteros**, an evolutionary biologist studying how genomic variation and species interactions shape one another over time. Using the mutualism between figs and their wasps as a model, I combine field ecology with genomics to ask how coevolution generates and maintains diversity, and what drives adaptation, specialization, and speciation.
 
 **Skills & Expertise**
 
