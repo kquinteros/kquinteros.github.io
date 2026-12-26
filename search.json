@@ -25,14 +25,14 @@
     "href": "projects/florida-ficus/index.html",
     "title": "Population Genomics of Florida’s Native Figs",
     "section": "",
-    "text": "Study system: Ficus aurea and Ficus citrifolia\nRegion: Florida TODO: add any other regions sampled\nApproach: Population genomics using fresh field collections and historical herbarium specimens\nStage: Ongoing (postdoctoral research, University of Maryland)\nCollaborators: TODO: list collaborators, lab, and herbaria; specimens include material from the Smithsonian National Museum of Natural History\nFunding: TODO: add funding source if appropriate"
+    "text": "Study system: Ficus aurea and Ficus citrifolia\nApproach: Population genomics using fresh field collections and historical herbarium specimens\nStage: Ongoing (postdoctoral research, University of Maryland)\nCollaborators: Machado lab, and herbaria; specimens include material from the Smithsonian National Museum of Natural History"
   },
   {
     "objectID": "projects/florida-ficus/index.html#research-question",
     "href": "projects/florida-ficus/index.html#research-question",
     "title": "Population Genomics of Florida’s Native Figs",
     "section": "Research question",
-    "text": "Research question\nFicus aurea and Ficus citrifolia are the two fig species native to the United States. They form a species complex, so we expect strong population structure and possibly additional, unrecognized species. This project asks how genetic diversity is structured within and between these two figs in Florida, and where the boundaries between species lie. TODO: add any specific hypotheses, e.g., about the role of pollinators or historical changes in range"
+    "text": "Research question\nFicus aurea and Ficus citrifolia are the two fig species native to the United States. They form a species complex, so we expect strong population structure and possibly additional, unrecognized species. This project asks how genetic diversity is structured within and between these two figs in Florida, and where the boundaries between species lie?"
   },
   {
     "objectID": "projects/florida-ficus/index.html#approach",
@@ -46,35 +46,35 @@
     "href": "projects/florida-ficus/index.html#data-and-methods",
     "title": "Population Genomics of Florida’s Native Figs",
     "section": "Data and methods",
-    "text": "Data and methods\n\nField sampling. Geo-referenced collections of F. aurea and F. citrifolia in Florida State Parks, mapped in R using public state and park boundary data (see the blog post).\nHerbarium DNA. DNA extraction from historical herbarium leaves with a modified Qiagen DNeasy Plant Mini protocol, and Illumina library construction with the B.E.S.T. protocol, designed for degraded DNA. We modified it to use NEB Q5U polymerase, which does not stall at uracils produced by DNA damage (see the blog post).\nReference-quality DNA. High-molecular-weight DNA extraction from Ficus leaves and fig wasps for long-read sequencing (see the blog post), and testing of an in-house chromosome conformation capture protocol (DLO Hi-C) (see the blog post). TODO: confirm whether these are for reference genomes for this project\nGenomic analyses. TODO: add planned sequencing strategy and analyses, e.g., population structure, phylogenomics, species delimitation, demographic history"
+    "text": "Data and methods\n\nField sampling. Geo-referenced collections of F. aurea and F. citrifolia in Florida State Parks, mapped in R using public state and park boundary data (see the blog post).\nHerbarium DNA. DNA extraction from historical herbarium leaves with a modified Qiagen DNeasy Plant Mini protocol, and Illumina library construction with the B.E.S.T. protocol, designed for degraded DNA. We modified it to use NEB Q5U polymerase, which does not stall at uracils produced by DNA damage (see the blog post).\nReference-quality DNA. High-molecular-weight DNA extraction from Ficus leaves and fig wasps for long-read sequencing (see the blog post), and testing of an in-house chromosome conformation capture protocol (DLO Hi-C) (see the blog post).\nGenomic analyses. population structure, phylogenomics, species delimitation, demographic history"
   },
   {
     "objectID": "projects/florida-ficus/index.html#progress-and-early-results",
     "href": "projects/florida-ficus/index.html#progress-and-early-results",
     "title": "Population Genomics of Florida’s Native Figs",
     "section": "Progress and early results",
-    "text": "Progress and early results\n\nWe have mapped geo-referenced individuals of both species across Florida State Parks.\nWe have extracted DNA and built Illumina libraries from herbarium specimens, including some about a century old, and are testing how DNA and library yields relate to specimen age.\nWhole-genome resequencing of 12 fig individuals separated the two species and identified one F. aurea individual with about 16% F. citrifolia ancestry (see Cryptic Fig Wasp Diversity in Florida).\nTODO: add results as they become available"
+    "text": "Progress and early results\n\nWe have mapped geo-referenced individuals of both species across Florida State Parks.\nWe have extracted DNA and built Illumina libraries from herbarium specimens, including some about a century old, and are testing how DNA and library yields relate to specimen age.\nWhole-genome resequencing of 12 fig individuals separated the two species and identified one F. aurea individual with about 16% F. citrifolia ancestry (see Cryptic Fig Wasp Diversity in Florida).\nSee blog posts for updates"
   },
   {
     "objectID": "projects/florida-ficus/index.html#why-it-matters",
     "href": "projects/florida-ficus/index.html#why-it-matters",
     "title": "Population Genomics of Florida’s Native Figs",
     "section": "Why it matters",
-    "text": "Why it matters\nResolving species boundaries in the F. aurea and F. citrifolia complex is needed to understand the diversity of figs native to the United States and of the wasps that pollinate them. Herbarium collections make it possible to sample populations across space and time that would be difficult or impossible to collect today. The lab methods developed here for degraded DNA are also useful for other museum-based plant genomics. TODO: add conservation or ecological relevance if applicable"
+    "text": "Why it matters\nResolving species boundaries in the F. aurea and F. citrifolia complex is needed to understand the diversity of figs native to the United States and of the wasps that pollinate them. Herbarium collections make it possible to sample populations across space and time that would be difficult or impossible to collect today."
   },
   {
     "objectID": "projects/florida-ficus/index.html#outputs",
     "href": "projects/florida-ficus/index.html#outputs",
     "title": "Population Genomics of Florida’s Native Figs",
     "section": "Outputs",
-    "text": "Outputs\n\nBlog: Mapping Ficus aurea and Ficus citrifolia in Florida State Parks\nBlog: DNA extraction and B.E.S.T. library construction from herbarium Ficus leaves\nBlog: Extracting high-molecular-weight DNA from Ficus leaves and fig wasps\nTODO: add publications, data, and code as they become available"
+    "text": "Outputs\n\nBlog: Mapping Ficus aurea and Ficus citrifolia in Florida State Parks\nBlog: DNA extraction and B.E.S.T. library construction from herbarium Ficus leaves\nBlog: Extracting high-molecular-weight DNA from Ficus leaves and fig wasps"
   },
   {
     "objectID": "projects/chemical_ecology/index.html",
     "href": "projects/chemical_ecology/index.html",
     "title": "Chemical Ecology of Figs",
     "section": "",
-    "text": "Study system: Ficus maxima, Ficus glabrata, and their hybrids (Ficus section Pharmacosycea)\nApproach: Genomic identification of hybrids combined with analysis of floral volatile organic compounds (VOCs)\nStage: A chapter of my PhD dissertation; manuscript in preparation TODO: confirm status\nCollaborators: TODO: list collaborators and lab affiliations\nField site: TODO: add location of field sampling"
+    "text": "Study system: Ficus maxima, Ficus glabrata, and their hybrids (Ficus section Pharmacosycea)\nApproach: Genomic identification of hybrids combined with analysis of floral volatile organic compounds (VOCs)\nStage: A chapter of my PhD dissertation\nField site: Barro Colorado Nature Monument"
   },
   {
     "objectID": "projects/chemical_ecology/index.html#research-question",
@@ -95,14 +95,14 @@
     "href": "projects/chemical_ecology/index.html#data-and-methods",
     "title": "Chemical Ecology of Figs",
     "section": "Data and methods",
-    "text": "Data and methods\n\nHybrid identification. Genome-wide genetic data from F. maxima, F. glabrata, and putative hybrids, analyzed with genetic clustering (ancestry proportions), hybrid-class assignment (pure parents, F1 hybrids, and backcrosses), and principal component analysis. TODO: confirm the sequencing method and the hybrid-classification software\nVolatile collection. Headspace sampling of volatiles from receptive figs in the field, both on the tree and from detached receptive figs. TODO: confirm sampling method, adsorbent, and sample sizes\nChemical analysis. TODO: confirm analytical method, e.g., GC-MS, and compound identification approach\nComparisons. Overlap of compounds among parents and hybrids, and ordination of volatile profiles (principal component analysis and constrained ordination).\n\n\n\n\nLeft: field sampling of fig volatiles and a receptive fig. Centre: genetic identification of F. maxima, F. glabrata, F1 hybrids, and backcrosses. Right: compounds shared among parents and hybrids, and ordination of volatile profiles from detached receptive figs."
+    "text": "Data and methods\n\nHybrid identification. Genome-wide genetic data from F. maxima, F. glabrata, and putative hybrids, analyzed with genetic clustering (ancestry proportions), hybrid-class assignment (pure parents, F1 hybrids, and backcrosses), and principal component analysis. TODO: confirm the sequencing method and the hybrid-classification software\nVolatile collection. Headspace sampling of volatiles from receptive figs in the field, both on the tree and from detached receptive figs.\nChemical analysis. GC-MS, and compound identification approach\nComparisons. Overlap of compounds among parents and hybrids, and ordination of volatile profiles (principal component analysis and constrained ordination).\n\n\n\n\nLeft: field sampling of fig volatiles and a receptive fig. Centre: genetic identification of F. maxima, F. glabrata, F1 hybrids, and backcrosses. Right: compounds shared among parents and hybrids, and ordination of volatile profiles from detached receptive figs."
   },
   {
     "objectID": "projects/chemical_ecology/index.html#key-findings",
     "href": "projects/chemical_ecology/index.html#key-findings",
     "title": "Chemical Ecology of Figs",
     "section": "Key findings",
-    "text": "Key findings\n\nGenetic data identified hybrids between F. maxima and F. glabrata, including F1 hybrids and backcrosses.\nHybrids shared many volatile compounds with their parent species.\nHybrids also produced unique compounds not found in either parent, an example of transgressive trait expression.\nVolatile profiles separated the two parent species and the hybrids in ordination space.\nTODO: add key numbers, e.g., total compounds detected and the number unique to hybrids"
+    "text": "Key findings\n\nGenetic data identified hybrids between F. maxima and F. glabrata, including F1 hybrids and backcrosses.\nHybrids shared many volatile compounds with their parent species.\nHybrids also produced unique compounds not found in either parent, an example of transgressive trait expression.\nVolatile profiles separated the two parent species and the hybrids in ordination space."
   },
   {
     "objectID": "projects/chemical_ecology/index.html#why-it-matters",
@@ -116,7 +116,7 @@
     "href": "projects/chemical_ecology/index.html#outputs",
     "title": "Chemical Ecology of Figs",
     "section": "Outputs",
-    "text": "Outputs\n\nQuinteros K (2022). An integrated approach to studying the coevolution of the fig and fig-wasp mutualism. PhD dissertation, Iowa State University. https://doi.org/10.31274/td-20240329-59\nTODO: add manuscript or preprint citation and links to data or code"
+    "text": "Outputs\n\nQuinteros K (2022). An integrated approach to studying the coevolution of the fig and fig-wasp mutualism. PhD dissertation, Iowa State University. https://doi.org/10.31274/td-20240329-59"
   },
   {
     "objectID": "projects/fig-wasp-communities/index.html",
@@ -172,14 +172,14 @@
     "href": "projects/chemosensory-evolution/index.html",
     "title": "Chemosensory Gene Evolution in Fig Wasps",
     "section": "",
-    "text": "Study system: Fig wasps (Chalcidoidea) associated with figs (Ficus), including Pegoscapus pollinators\nApproach: Comparative genomics and transcriptomics of chemosensory gene families\nFunding: National Science Foundation Postdoctoral Research Fellowship in Biology (2022–2024) TODO: add award number if you want it listed\nLab: Department of Biology, University of Maryland TODO: confirm lab and mentor wording\nStage: Manuscript in preparation TODO: confirm"
+    "text": "Study system: Fig wasps (Chalcidoidea) associated with figs (Ficus), including Pegoscapus pollinators\nApproach: Comparative genomics and transcriptomics of chemosensory gene families\nFunding: National Science Foundation Postdoctoral Research Fellowship in Biology (2022–2024)\nLab: Department of Biology, University of Maryland, College Park, Carlos Machado Lab\nStage: Manuscript in preparation"
   },
   {
     "objectID": "projects/chemosensory-evolution/index.html#research-question",
     "href": "projects/chemosensory-evolution/index.html#research-question",
     "title": "Chemosensory Gene Evolution in Fig Wasps",
     "section": "Research question",
-    "text": "Research question\nFloral fragrance detection is a complex trait that mediates many interactions between plants and insects. In insects, chemosensory gene families expressed in the antennae, such as odorant receptors, gustatory receptors, ionotropic receptors, odorant-binding proteins, and chemosensory proteins, take part in recognizing floral scents. TODO: confirm which gene families you study In the fig–fig wasp mutualism, female wasps locate receptive figs of the right species using scent, so the genes that detect those signals are central to host specificity. This project asks which ecological factors generate and maintain variation in the genes that fig wasps use to detect their hosts."
+    "text": "Research question\nFloral fragrance detection is a complex trait that mediates many interactions between plants and insects. In insects, chemosensory gene families expressed in the antennae, such as odorant receptors, gustatory receptors, ionotropic receptors, odorant-binding proteins, and chemosensory proteins, take part in recognizing floral scents. In the fig–fig wasp mutualism, female wasps locate receptive figs of the right species using scent, so the genes that detect those signals are central to host specificity. This project asks how differences in life-history strategy influence the origin and maintenance of variation in the chemosensory genes that fig wasps use to detect their host figs."
   },
   {
     "objectID": "projects/chemosensory-evolution/index.html#aims",
@@ -193,14 +193,14 @@
     "href": "projects/chemosensory-evolution/index.html#data-and-methods",
     "title": "Chemosensory Gene Evolution in Fig Wasps",
     "section": "Data and methods",
-    "text": "Data and methods\n\nTranscriptomics. TODO: describe the RNA-seq data, e.g., species, tissues (antennae vs. body), sexes, replicates, sequencing platform\nGene family annotation. TODO: describe how chemosensory genes were identified and curated, e.g., BITACORA or HMM-based searches\nGenomic resources. Fig wasp reference genomes, including the Pegoscapus hoffmeyeri sp. A assembly (see Genomic Adaptation in Fig Wasps). TODO: list other genomes used\nAnalyses. TODO: add analyses, e.g., differential expression, gene family size evolution (CAFE), tests of selection, phylogenetic comparative methods\nWorkflows. Modular analysis pipelines in R and Python run with Snakemake; deep-learning variant calling with DeepVariant. TODO: confirm which of these belong to this project"
+    "text": "Data and methods\n\nGene family annotation. BITACORA or HMM-based searches\nGenomic resources. Fig wasp reference genomes, including the Pegoscapus hoffmeyeri sp. A assembly (see Genomic Adaptation in Fig Wasps).\nAnalyses. differential expression, gene family size evolution (CAFE), tests of selection, phylogenetic comparative methods\nWorkflows. Modular analysis pipelines in R and Python run with Snakemake; deep-learning variant calling with DeepVariant."
   },
   {
     "objectID": "projects/chemosensory-evolution/index.html#key-findings",
     "href": "projects/chemosensory-evolution/index.html#key-findings",
     "title": "Chemosensory Gene Evolution in Fig Wasps",
     "section": "Key findings",
-    "text": "Key findings\n\nTODO: add main results, e.g., gene family sizes, antenna-biased genes, differences between specialists and generalists"
+    "text": "Key findings\n\nIN-PROGRESS"
   },
   {
     "objectID": "projects/chemosensory-evolution/index.html#why-it-matters",
@@ -214,7 +214,7 @@
     "href": "projects/chemosensory-evolution/index.html#outputs",
     "title": "Chemosensory Gene Evolution in Fig Wasps",
     "section": "Outputs",
-    "text": "Outputs\n\nTODO: add manuscript or preprint, data accessions, and code links\nRelated: Genomic Adaptation in Fig Wasps and Chemical Ecology of Figs\n\nHeader image credit: © majcot – stock.adobe.com"
+    "text": "Outputs\n\nRelated: Genomic Adaptation in Fig Wasps and Chemical Ecology of Figs\n\nHeader image credit: © majcot – stock.adobe.com"
   },
   {
     "objectID": "posts/2025-11-04-DLo-HiC/2025-11-04.html",
@@ -431,14 +431,14 @@
     "href": "projects/florida-fig-wasps/index.html",
     "title": "Cryptic Fig Wasp Diversity in Florida",
     "section": "",
-    "text": "Study system: Ficus aurea, F. citrifolia (and naturalized F. benghalensis), their pollinators (Pegoscapus, Eupristina), and non-pollinating fig wasps (NPFWs)\nRegion: Southern Florida, sampled over three years (2024–2026)\nApproach: Field sampling of figs and emerging wasps, community analyses, COI barcoding and phylogenetics, and whole-genome resequencing of the fig hosts\nStage: Manuscript in preparation (Evidence of cryptic fig wasp diversity and introgression in Florida’s native fig–fig wasp mutualisms) TODO: update status when submitted\nCollaborators: Wasp identifications with fig wasp taxonomist Fernando Henrique Farache (Instituto Federal Goiano, Brazil) TODO: add other co-authors and lab"
+    "text": "Study system: Ficus aurea, F. citrifolia (and naturalized F. benghalensis), their pollinators (Pegoscapus, Eupristina), and non-pollinating fig wasps (NPFWs)\nRegion: Southern Florida, sampled over three years (2024–2026)\nApproach: Field sampling of figs and emerging wasps, community analyses, COI barcoding and phylogenetics, and whole-genome resequencing of the fig hosts\nStage: Manuscript in review (Evidence of cryptic fig wasp diversity and introgression in Florida’s native fig–fig wasp mutualisms)"
   },
   {
     "objectID": "projects/florida-fig-wasps/index.html#research-question",
     "href": "projects/florida-fig-wasps/index.html#research-question",
     "title": "Cryptic Fig Wasp Diversity in Florida",
     "section": "Research question",
-    "text": "Research question\nIn tightly coupled interactions such as mutualisms, cryptic species can hide the true pattern of partner associations and make species interactions and community structure hard to interpret. Florida hosts the only two fig species native to the continental United States, Ficus aurea and F. citrifolia. Their pollinating and non-pollinating fig wasp communities were described ecologically three to four decades ago, but species boundaries still rest almost entirely on morphology. This project asks: how many wasp species are really there, how strictly are they tied to each host, and do the two native figs exchange genes?"
+    "text": "Research question\nIn tightly coupled interactions such as mutualisms, cryptic species can hide the true pattern of partner associations and make species interactions and community structure hard to interpret. Florida hosts the only two fig species native to the continental United States, Ficus aurea and F. citrifolia. Their pollinating and non-pollinating fig wasp communities were described ecologically three to four decades ago, but species boundaries still rest almost entirely on morphology. This project asks: how many wasp species are really there, how strictly are they tied to each host, and do the two native figs interbreed?"
   },
   {
     "objectID": "projects/florida-fig-wasps/index.html#approach",
@@ -473,14 +473,14 @@
     "href": "projects/florida-fig-wasps/index.html#outputs",
     "title": "Cryptic Fig Wasp Diversity in Florida",
     "section": "Outputs",
-    "text": "Outputs\n\nQuinteros K, et al. Evidence of cryptic fig wasp diversity and introgression in Florida’s native fig–fig wasp mutualisms. Manuscript in preparation. TODO: confirm author list and update when submitted\nManuscript source: GitHub repository\nBlog: Mapping Ficus aurea and Ficus citrifolia in Florida State Parks\nTODO: add data accessions (e.g., GenBank COI, SRA) when available"
+    "text": "Outputs\n\nQuinteros K, et al. Evidence of cryptic fig wasp diversity and introgression in Florida’s native fig–fig wasp mutualisms. Manuscript in review\nManuscript source: GitHub repository\nBlog: Mapping Ficus aurea and Ficus citrifolia in Florida State Parks"
   },
   {
     "objectID": "projects/fig-wasp-genomics/index.html",
     "href": "projects/fig-wasp-genomics/index.html",
     "title": "Genomic Adaptation in Fig Wasps",
     "section": "",
-    "text": "Study system: Pegoscapus hoffmeyeri sp. A, obligate pollinator of Ficus obtusifolia\nApproach: Genome assembly and annotation, transposable element (TE) analysis, and molecular evolution\nStage: Published in Genome Biology and Evolution (Zhao, Quinteros & Machado 2025); ongoing population genomics TODO: confirm\nLab: Machado Lab, Department of Biology, University of Maryland TODO: confirm wording"
+    "text": "Study system: Pegoscapus hoffmeyeri sp. A, obligate pollinator of Ficus obtusifolia\nApproach: Genome assembly and annotation, transposable element (TE) analysis, and molecular evolution\nStage: Published in Genome Biology and Evolution (Zhao, Quinteros & Machado 2025); ongoing population genomics\nLab: Machado Lab, Department of Biology, University of Maryland"
   },
   {
     "objectID": "projects/fig-wasp-genomics/index.html#research-question",
@@ -501,7 +501,7 @@
     "href": "projects/fig-wasp-genomics/index.html#data-and-methods",
     "title": "Genomic Adaptation in Fig Wasps",
     "section": "Data and methods",
-    "text": "Data and methods\n\nGenome assembly and annotation of P. hoffmeyeri sp. A. TODO: confirm sequencing technologies (e.g., PacBio HiFi, Illumina, Hi-C) and assembly and annotation tools\nTE annotation and identification of pericentromeric TE-rich regions.\nGene completeness assessment with BUSCO (Benchmarking Universal Single-Copy Orthologs).\nNucleotide diversity and protein-coding sequence evolution compared between TE-rich regions and the rest of the genome.\nGene composition analyses, including GC content at third codon positions (GC3)."
+    "text": "Data and methods\n\nGenome assembly and annotation of P. hoffmeyeri sp. A. (PacBio HiFi, Illumina, Hi-C) and assembly and annotation tools\nTE annotation and identification of pericentromeric TE-rich regions.\nGene completeness assessment with BUSCO (Benchmarking Universal Single-Copy Orthologs).\nNucleotide diversity and protein-coding sequence evolution compared between TE-rich regions and the rest of the genome.\nGene composition analyses, including GC content at third codon positions (GC3)."
   },
   {
     "objectID": "projects/fig-wasp-genomics/index.html#key-findings",
@@ -522,21 +522,21 @@
     "href": "projects/fig-wasp-genomics/index.html#ongoing-directions",
     "title": "Genomic Adaptation in Fig Wasps",
     "section": "Ongoing directions",
-    "text": "Ongoing directions\nTODO: confirm or edit. The earlier version of this page listed the following planned work:\n\nPopulation genomics of Pegoscapus fig wasps (π, dXY, FST) to study divergence, adaptation, and speciation.\nSelection scans across chemosensory gene families, which may underlie host-fig recognition.\nWhole-genome sequencing with PacBio HiFi and Illumina."
+    "text": "Ongoing directions\n\nPopulation genomics of Pegoscapus fig wasps (π, dXY, FST) to study divergence, adaptation, and speciation.\nSelection scans across chemosensory gene families, which may underlie host-fig recognition.\nWhole-genome sequencing with PacBio HiFi and Illumina."
   },
   {
     "objectID": "projects/fig-wasp-genomics/index.html#outputs",
     "href": "projects/fig-wasp-genomics/index.html#outputs",
     "title": "Genomic Adaptation in Fig Wasps",
     "section": "Outputs",
-    "text": "Outputs\n\nZhao Z, Quinteros K, Machado CA (2025). Evolutionary consequences of unusually large pericentric TE-rich regions in the genome of a Neotropical fig wasp. Genome Biology and Evolution 17(9): evaf158. https://doi.org/10.1093/gbe/evaf158\nRelated lab methods: High-molecular-weight DNA extraction from Ficus leaves and fig wasps and DLO Hi-C protocol\nTODO: add data accessions (e.g., NCBI BioProject) and links to code"
+    "text": "Outputs\n\nZhao Z, Quinteros K, Machado CA (2025). Evolutionary consequences of unusually large pericentric TE-rich regions in the genome of a Neotropical fig wasp. Genome Biology and Evolution 17(9): evaf158. https://doi.org/10.1093/gbe/evaf158\nRelated lab methods: High-molecular-weight DNA extraction from Ficus leaves and fig wasps and DLO Hi-C protocol"
   },
   {
     "objectID": "projects/phylogeography/index.html",
     "href": "projects/phylogeography/index.html",
     "title": "Comparative Phylogeography and Population Genomics of Ficus petiolaris and Its Pollinator",
     "section": "",
-    "text": "Study system: Ficus petiolaris and its pollinating wasp Pegoscapus sp.\nRegion: Baja California and mainland Mexico, from Sonora to Oaxaca\nApproach: Comparative population genomics and phylogeography\nStage: Preprint (Quinteros et al. 2024); a chapter of my PhD dissertation\nCollaborators: TODO: list collaborators and lab affiliations"
+    "text": "Study system: Ficus petiolaris and its pollinating wasp Pegoscapus sp.\nRegion: Baja California and mainland Mexico, from Sonora to Oaxaca\nApproach: Comparative population genomics and phylogeography\nStage: Preprint (Quinteros et al. 2024); a chapter of my PhD dissertation"
   },
   {
     "objectID": "projects/phylogeography/index.html#research-question",
@@ -557,28 +557,28 @@
     "href": "projects/phylogeography/index.html#data-and-methods",
     "title": "Comparative Phylogeography and Population Genomics of Ficus petiolaris and Its Pollinator",
     "section": "Data and methods",
-    "text": "Data and methods\n\nField collections of fig and wasp populations across the range (regional groups include Baja California, Coastal and Inland Sonora, Central Mexico, and Southern Oaxaca).\nGenome-wide SNP data for both partners: reduced-representation (RAD-type) data for F. petiolaris and ultraconserved elements (UCEs, assembled with PHYLUCE) for Pegoscapus. TODO: confirm the methods, and add numbers of individuals, populations, and loci\nGenetic diversity and differentiation within and among populations (expected heterozygosity, FIS, pairwise FST).\nPopulation structure with STRUCTURE, snapclust, and principal component analysis, including tests of possible hybrid individuals between genetic clusters.\nLineage trees with SVDquartets, and population graphs to describe connectivity among regions.\nIsolation by distance with Mantel tests, compared between the northern and southern phylogroups.\nTODO: add any demographic or divergence-time analyses"
+    "text": "Data and methods\n\nField collections of fig and wasp populations across the range (regional groups include Baja California, Coastal and Inland Sonora, Central Mexico, and Southern Oaxaca).\nGenome-wide SNP data for both partners: reduced-representation (RAD-type) data for F. petiolaris and ultraconserved elements (UCEs, assembled with PHYLUCE) for Pegoscapus.\nGenetic diversity and differentiation within and among populations (expected heterozygosity, FIS, pairwise FST).\nPopulation structure with STRUCTURE, snapclust, and principal component analysis, including tests of possible hybrid individuals between genetic clusters.\nLineage trees with SVDquartets, and population graphs to describe connectivity among regions.\nIsolation by distance with Mantel tests, compared between the northern and southern phylogroups."
   },
   {
     "objectID": "projects/phylogeography/index.html#key-findings",
     "href": "projects/phylogeography/index.html#key-findings",
     "title": "Comparative Phylogeography and Population Genomics of Ficus petiolaris and Its Pollinator",
     "section": "Key findings",
-    "text": "Key findings\n\nA shared major barrier. In both the fig and the wasp, the Trans-Mexican Volcanic Belt separates a northern and a southern phylogroup.\nDifferent patterns in the north. Within the northern phylogroup, the fig shows a strong genetic break across the Gulf of California. The wasp shows no genetic structure across a range of about 1,500 km and only weak isolation by distance.\nDifferent patterns in the south. In the southern phylogroup, wasp populations show clear genetic differentiation over distances as short as about 300 km.\nPartly matching subdivisions. We define three subspecies-level groups in each partner, but their geographic boundaries only partly coincide. TODO: confirm wording\nOverall, range-wide genetic patterns are driven mainly by traits specific to each species rather than by shared barriers or correlated gene flow, despite the close interaction between the two partners."
+    "text": "Key findings\n\nA shared major barrier. In both the fig and the wasp, the Trans-Mexican Volcanic Belt separates a northern and a southern phylogroup.\nDifferent patterns in the north. Within the northern phylogroup, the fig shows a strong genetic break across the Gulf of California. The wasp shows no genetic structure across a range of about 1,500 km and only weak isolation by distance.\nDifferent patterns in the south. In the southern phylogroup, wasp populations show clear genetic differentiation over distances as short as about 300 km.\nPartly matching subdivisions. We define three subspecies-level groups in each partner, but their geographic boundaries only partly coincide.\nOverall, range-wide genetic patterns are driven mainly by traits specific to each species rather than by shared barriers or correlated gene flow, despite the close interaction between the two partners."
   },
   {
     "objectID": "projects/phylogeography/index.html#why-it-matters",
     "href": "projects/phylogeography/index.html#why-it-matters",
     "title": "Comparative Phylogeography and Population Genomics of Ficus petiolaris and Its Pollinator",
     "section": "Why it matters",
-    "text": "Why it matters\nThese results show that even obligate partners need not share a common phylogeographic history. Differences in life history and dispersal between a long-lived tree and its short-lived pollinator may be enough to decouple their genetic structure. This matters for how we interpret co-diversification in figs and fig wasps: congruent structure should not be assumed from the strength of the interaction alone. TODO: optionally add one sentence on implications for speciation or conservation in this system"
+    "text": "Why it matters\nThese results show that even obligate partners need not share a common phylogeographic history. Differences in life history and dispersal between a long-lived tree and its short-lived pollinator may be enough to decouple their genetic structure. This matters for how we interpret co-diversification in figs and fig wasps: congruent structure should not be assumed from the strength of the interaction alone."
   },
   {
     "objectID": "projects/phylogeography/index.html#outputs",
     "href": "projects/phylogeography/index.html#outputs",
     "title": "Comparative Phylogeography and Population Genomics of Ficus petiolaris and Its Pollinator",
     "section": "Outputs",
-    "text": "Outputs\n\nQuinteros K, Piatscheck F, Satler J, et al. (2024). Comparative phylogeography of Mexican rock fig (Ficus petiolaris) and its fig wasp pollinator: Effects of abiotic versus biotic factors. Authorea (preprint). https://doi.org/10.22541/au.171178184.46423166/v1\nQuinteros K (2022). An integrated approach to studying the coevolution of the fig and fig-wasp mutualism. PhD dissertation, Iowa State University. https://doi.org/10.31274/td-20240329-59\nAnalysis scripts: ficus-phylogeography on GitHub\nTODO: add the journal citation once the preprint is published, and data links (e.g., Dryad, SRA)"
+    "text": "Outputs\n\nQuinteros K, Piatscheck F, Satler J, et al. (2024). Comparative phylogeography of Mexican rock fig (Ficus petiolaris) and its fig wasp pollinator: Effects of abiotic versus biotic factors. Authorea (preprint). https://doi.org/10.22541/au.171178184.46423166/v1\nQuinteros K (2022). An integrated approach to studying the coevolution of the fig and fig-wasp mutualism. PhD dissertation, Iowa State University. https://doi.org/10.31274/td-20240329-59\nAnalysis scripts: ficus-phylogeography on GitHub"
   },
   {
     "objectID": "projects.html",
