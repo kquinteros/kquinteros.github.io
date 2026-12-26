@@ -32,7 +32,7 @@
     "href": "projects/florida-ficus/index.html#research-question",
     "title": "Population Genomics of Florida’s Native Figs",
     "section": "Research question",
-    "text": "Research question\nFicus aurea and Ficus citrifolia are the two fig species native to the United States. They form a species complex, so we expect strong population structure and possibly additional, unrecognized species. This project asks how genetic diversity is structured within and between these two figs in Florida, and where the boundaries between species lie?"
+    "text": "Research question\nFicus aurea and Ficus citrifolia are the two fig species native to the United States. They form a species complex, so we expect strong population structure and possibly additional, unrecognized species. This project asks how genetic diversity is structured within and between these two figs in Florida, and where the boundaries between species lie."
   },
   {
     "objectID": "projects/florida-ficus/index.html#approach",
@@ -46,28 +46,28 @@
     "href": "projects/florida-ficus/index.html#data-and-methods",
     "title": "Population Genomics of Florida’s Native Figs",
     "section": "Data and methods",
-    "text": "Data and methods\n\nField sampling. Geo-referenced collections of F. aurea and F. citrifolia in Florida State Parks, mapped in R using public state and park boundary data (see the blog post).\nHerbarium DNA. DNA extraction from historical herbarium leaves with a modified Qiagen DNeasy Plant Mini protocol, and Illumina library construction with the B.E.S.T. protocol, designed for degraded DNA. We modified it to use NEB Q5U polymerase, which does not stall at uracils produced by DNA damage (see the blog post).\nReference-quality DNA. High-molecular-weight DNA extraction from Ficus leaves and fig wasps for long-read sequencing (see the blog post), and testing of an in-house chromosome conformation capture protocol (DLO Hi-C) (see the blog post).\nGenomic analyses. population structure, phylogenomics, species delimitation, demographic history"
+    "text": "Data and methods\n\nField sampling. Geo-referenced collections of F. aurea and F. citrifolia in Florida State Parks, mapped in R using public state and park boundary data (see the blog post).\nHerbarium DNA. DNA extraction from historical herbarium leaves with a modified Qiagen DNeasy Plant Mini protocol, and Illumina library construction with the B.E.S.T. protocol, designed for degraded DNA. We modified it to use NEB Q5U polymerase, which does not stall at uracils produced by DNA damage (see the blog post).\nReference-quality DNA. High-molecular-weight DNA extraction from Ficus leaves and fig wasps for long-read sequencing (see the blog post), and testing of an in-house chromosome conformation capture protocol (DLO Hi-C) (see the blog post).\nGenomic analyses. Population structure, phylogenomics, species delimitation, demographic history"
   },
   {
     "objectID": "projects/florida-ficus/index.html#progress-and-early-results",
     "href": "projects/florida-ficus/index.html#progress-and-early-results",
     "title": "Population Genomics of Florida’s Native Figs",
     "section": "Progress and early results",
-    "text": "Progress and early results\n\nWe have mapped geo-referenced individuals of both species across Florida State Parks.\nWe have extracted DNA and built Illumina libraries from herbarium specimens, including some about a century old, and are testing how DNA and library yields relate to specimen age.\nWhole-genome resequencing of 12 fig individuals separated the two species and identified one F. aurea individual with about 16% F. citrifolia ancestry (see Cryptic Fig Wasp Diversity in Florida).\nSee blog posts for updates"
+    "text": "Progress and early results\n\nWe have mapped geo-referenced individuals of both species across Florida State Parks.\nWe have extracted DNA and built Illumina libraries from herbarium specimens, including some about a century old, and are testing how DNA and library yields relate to specimen age.\nWhole-genome resequencing of 12 fig individuals separated the two species and identified one F. aurea individual with about 16% F. citrifolia ancestry (see Cryptic Fig Wasp Diversity in Florida)."
   },
   {
     "objectID": "projects/florida-ficus/index.html#why-it-matters",
     "href": "projects/florida-ficus/index.html#why-it-matters",
     "title": "Population Genomics of Florida’s Native Figs",
     "section": "Why it matters",
-    "text": "Why it matters\nResolving species boundaries in the F. aurea and F. citrifolia complex is needed to understand the diversity of figs native to the United States and of the wasps that pollinate them. Herbarium collections make it possible to sample populations across space and time that would be difficult or impossible to collect today."
+    "text": "Why it matters\nResolving species boundaries in the F. aurea and F. citrifolia complex is needed to understand the diversity of figs native to the United States and of the wasps that pollinate them. Herbarium collections make it possible to sample populations across space and time that would be difficult or impossible to collect today. The lab methods developed here for degraded DNA are also useful for other museum-based plant genomics."
   },
   {
     "objectID": "projects/florida-ficus/index.html#outputs",
     "href": "projects/florida-ficus/index.html#outputs",
     "title": "Population Genomics of Florida’s Native Figs",
     "section": "Outputs",
-    "text": "Outputs\n\nBlog: Mapping Ficus aurea and Ficus citrifolia in Florida State Parks\nBlog: DNA extraction and B.E.S.T. library construction from herbarium Ficus leaves\nBlog: Extracting high-molecular-weight DNA from Ficus leaves and fig wasps"
+    "text": "Outputs\n\nBlog: Mapping Ficus aurea and Ficus citrifolia in Florida State Parks\nBlog: DNA extraction and B.E.S.T. library construction from herbarium Ficus leaves\nBlog: Extracting high-molecular-weight DNA from Ficus leaves and fig wasp"
   },
   {
     "objectID": "projects/chemical_ecology/index.html",
