@@ -1,7 +1,5 @@
 ---
-git ---
 title: "Projects"
-description: "Research on the ecology, evolution, and genomics of the fig and fig wasp mutualism."
 listing:
   contents: projects
   sort: "date desc"
@@ -17,6 +15,45 @@ include-in-header:
     <style>
     /* project listing shows no date/author column, so drop the empty space it reserves */
     #listing-listing .quarto-post .metadata { display: none; }
+
+    /* intro text: comfortable line length */
+    .projects-intro { max-width: 46rem; font-size: 1.05rem; line-height: 1.7; }
+
+    /* central research question */
+    .research-question {
+      background: white;
+      border-left: 5px solid #EBA937;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+      margin: 1.5rem 0;
+      padding: 1.25rem 1.5rem;
+    }
+    .research-question p { margin: 0; }
+    .research-question strong {
+      color: #356CA0;
+      font-family: "Petrona", serif;
+      font-size: 1.4rem;
+      font-weight: 500;
+      line-height: 1.4;
+    }
+
+    /* one card per project */
+    #listing-listing { margin-top: 2rem; }
+    #listing-listing .quarto-post {
+      background: white;
+      border: 1px solid #e6e2d8;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+      margin-bottom: 1.25rem;
+      padding: 1.25rem;
+      transition: box-shadow 0.15s ease;
+    }
+    #listing-listing .quarto-post:hover { box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14); }
+    #listing-listing .quarto-post .thumbnail img {
+      border-radius: 6px;
+      object-fit: cover;
+      width: 100%;
+    }
     </style>
 title-block-banner: false
 
@@ -25,12 +62,16 @@ comments:
     repo: kquinteros/phylofignatico-comments 
 ---
 
+::: projects-intro
 Species rarely evolve alone. They depend on, exploit, and compete with one another, and these relationships influence which lineages adapt, specialize, diverge, or disappear. My research asks one broad question:
 
+::: research-question
 **How does genomic variation shape the evolution and persistence of species interactions, and how do those interactions, in turn, shape genomic variation?**
+:::
 
 I think of this as a feedback loop. Genetic differences affect which partners meet, recognize each other, and reproduce. Those partnerships then impose selection, alter gene flow, and change population sizes, which reshapes the variation available to the next generation.
 
 Tightly coevolved mutualisms are well suited to studying this loop because each partner's reproduction depends on the other. I work on one of the most specialized examples: figs (*Ficus*) and their pollinating wasps (Agaonidae). Figs rely on these wasps for pollination, and the wasps can develop only inside figs.
 
 Within this system, I combine fieldwork with population and comparative genomics to study genetic structure, host use, co-diversification, chemical ecology, and the evolution of wasp genomes and chemosensory genes. Click any project below for its question, approach, findings, and related outputs.
+:::
